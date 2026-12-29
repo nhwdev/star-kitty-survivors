@@ -43,11 +43,14 @@ if (film) {
   }, { threshold: 0.3 }).observe(film);
 }
 
-// 보고 있는 컴퓨터에 맞는 칸을 금색으로 알려 줍니다.
+// 보고 있는 폰이나 컴퓨터에 맞는 칸을 금색으로 알려 주고, 켜는 방법도 맨 앞에 놓습니다.
 if (document.querySelector(".system")) {
   const agent = navigator.userAgent;
-  const phone = /Android|iPhone|iPad|iPod/.test(agent) || (/Mac/.test(agent) && navigator.maxTouchPoints > 1);
-  const mine = /Windows/.test(agent) ? "windows" : /Mac/.test(agent) ? "mac" : /Linux|X11/.test(agent) ? "linux" : "";
-  if (phone) document.querySelector(".phone").hidden = false;
-  else document.getElementById(mine)?.classList.add("mine");
+  const apple = /iPhone|iPad|iPod/.test(agent) || (/Mac/.test(agent) && navigator.maxTouchPoints > 1);
+  const mine = /Android/.test(agent) ? "android" : /Windows/.test(agent) ? "windows" : /Mac/.test(agent) ? "mac" : /Linux|X11/.test(agent) ? "linux" : "";
+  if (apple) document.querySelector(".phone").hidden = false;
+  else if (mine) {
+    document.getElementById(mine).classList.add("mine");
+    document.querySelector(".hows").prepend(document.getElementById(`how-${mine}`));
+  }
 }
