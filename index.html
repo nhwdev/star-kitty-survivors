@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>별냥이의 밤샘 대소동</title>
+<meta name="description" content="별냥이, 파도리, 멍기사와 함께 15분 동안 몰려오는 꼬마 괴물들을 피해 살아남는 귀여운 액션 게임이에요.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="별냥이의 밤샘 대소동">
+<meta property="og:description" content="별냥이, 파도리, 멍기사와 함께 15분 동안 몰려오는 꼬마 괴물들을 피해 살아남는 귀여운 액션 게임이에요.">
+<meta property="og:url" content="https://starcat.noh.work/">
+<meta property="og:image" content="https://starcat.noh.work/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#160b2e">
+<link rel="icon" href="img/icon.png">
+<link rel="preload" href="fonts/jua.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<script src="js/page.js" defer></script>
+</head>
+<body>
+<header class="top">
+  <i class="sprite shot shooting" style="left:8%;top:5%"></i>
+  <i class="sprite shot shooting" style="left:34%;top:2%;animation-delay:-4s"></i>
+  <div class="title">
+    <h1>별냥이의 <b>밤샘 대소동</b></h1>
+    <p>오늘 밤은 잠 못 자요!<br>몰려오는 꼬마 괴물들을 피해<br>15분만 버텨 봐요.</p>
+    <a class="button" href="download/">별냥이 데려가기<i class="sprite shot paw" style="--x:3;--y:1"></i></a>
+  </div>
+</header>
+
+<div class="parade" aria-hidden="true">
+  <i class="sprite prop scenery" style="--x:0;--y:0;left:4%;--size:128px"></i><i class="sprite prop scenery" style="--x:1;--y:1;left:22%;--size:80px"></i><i class="sprite prop scenery" style="--x:0;--y:2;left:47%;--size:110px"></i><i class="sprite prop scenery" style="--x:2;--y:1;left:66%;--size:84px"></i><i class="sprite prop scenery" style="--x:0;--y:0;right:3%;--size:128px"></i>
+  <div class="runners"><i class="sprite enemy wiggle" style="--x:2;--y:0"></i><i class="sprite enemy wiggle" style="--x:2;--y:1"></i><i class="sprite enemy wiggle" style="--x:0;--y:2"></i><i class="sprite enemy fly" style="--x:0;--y:0"></i><i class="gap"></i><i class="sprite duck walk" style="--x:0;--y:1;--size:128px"></i><i class="sprite hero walk" style="--x:0;--y:1;--size:128px"></i><i class="sprite dog walk" style="--x:0;--y:1;--size:128px"></i></div>
+</div>
+
+<main>
+<section class="ground forest">
+  <div class="wrap">
+    <h2>진짜 이렇게 놀아요</h2>
+    <p>요리조리 피하기만 하세요. 공격은 별냥이가 알아서 해요!</p>
+    <div class="screen">
+      <i class="sprite prop beside" style="--x:0;--y:2;left:-128px"></i><i class="sprite prop beside" style="--x:1;--y:1;right:-132px"></i>
+      <div class="panel gold"><video src="media/play.mp4" poster="media/poster.webp" width="1280" height="720" muted loop playsinline preload="metadata" aria-label="별을 쏘며 괴물 떼를 피하고, 무기를 고르고, 보스를 물리치고, 쓰러진 친구를 살리는 실제 게임 영상"></video></div>
+      <button class="button violet film-button" type="button">재생하기</button>
+    </div>
+  </div>
+</section>
+
+<section class="ground forest">
+  <div class="wrap">
+    <div class="trail" aria-hidden="true"><i class="sprite drop" style="--x:3;--y:0"></i><i class="sprite shot" style="--x:3;--y:1"></i><i class="sprite shot" style="--x:3;--y:1"></i><i class="sprite drop" style="--x:3;--y:0"></i><i class="sprite shot" style="--x:3;--y:1"></i><i class="sprite shot" style="--x:3;--y:1"></i><i class="sprite drop" style="--x:3;--y:0"></i></div>
+    <h2>누구랑 갈까요?</h2>
+    <p>친구를 콕 눌러 보세요!</p>
+    <div class="cards">
+    <button class="card" type="button">
+      <i class="sprite hero friend walk" style="--x:0;--y:0"></i>
+      <strong>별냥이</strong>
+      <em>별을 쏘는 꼬마 마법사</em>
+      <span class="skill"><i class="sprite special" style="--x:0;--y:0"></i><span><b>별빛탄</b>가까운 적을 따라가는 별을 쏴요</span></span>
+    </button>
+    <button class="card" type="button">
+      <i class="sprite duck friend walk" style="--x:0;--y:0"></i>
+      <strong>파도리</strong>
+      <em>물방울을 날리는 꼬마 선원</em>
+      <span class="skill"><i class="sprite special" style="--x:1;--y:0"></i><span><b>물방울</b>여러 적을 뚫고 밀어내요</span></span>
+    </button>
+    <button class="card" type="button">
+      <i class="sprite dog friend walk" style="--x:0;--y:0"></i>
+      <strong>멍기사</strong>
+      <em>검을 휘두르는 꼬마 기사</em>
+      <span class="skill"><i class="sprite special" style="--x:3;--y:0"></i><span><b>검격</b>앞쪽을 넓게 베어요</span></span>
+    </button>
+    </div>
+  </div>
+</section>
+
+<section class="ground forest">
+  <div class="wrap">
+    <h2>어디로 갈까요?</h2>
+    <p>곳곳에서 커다란 보스가 기다려요.</p>
+    <div style="height:2.6rem"></div>
+    <div class="stage">
+      <div class="panel photo"><img src="img/shot-forest.webp" width="1280" height="720" loading="lazy" alt="별냥이가 달빛 숲에서 별을 쏘며 슬라임을 피하는 게임 화면"></div>
+      <div>
+        <h3>달빛 숲</h3>
+        <p>슬라임과 꼬마 유령이 사는 곳이에요. 처음이라면 여기서 시작해요.</p>
+        <div class="crowd" aria-hidden="true"><i class="sprite enemy wiggle" style="--x:0;--y:0"></i><i class="sprite enemy wiggle" style="--x:2;--y:0"></i><i class="sprite enemy wiggle" style="--x:0;--y:1"></i><i class="sprite enemy wiggle" style="--x:2;--y:1"></i><i class="sprite enemy wiggle" style="--x:0;--y:2"></i><i class="sprite enemy wiggle" style="--x:2;--y:2"></i><i class="sprite enemy wiggle" style="--x:0;--y:3"></i><i class="sprite enemy wiggle" style="--x:2;--y:3"></i></div>
+      </div>
+    </div>
+    <ul class="bosses">
+      <li><i class="sprite boss" style="--x:0;--y:0"></i><span>유령왕</span></li>
+      <li><i class="sprite boss" style="--x:0;--y:1"></i><span>수정 골렘</span></li>
+      <li><i class="sprite boss" style="--x:0;--y:2"></i><span>뿔갑옷 기사</span></li>
+      <li><i class="sprite boss" style="--x:0;--y:3"></i><span>별뿔 용</span></li>
+    </ul>
+  </div>
+  <div class="edge" aria-hidden="true"><i class="sprite prop" style="--x:0;--y:0"></i><i class="sprite prop" style="--x:1;--y:1"></i><i class="sprite prop" style="--x:2;--y:0"></i><i class="sprite prop" style="--x:0;--y:2"></i><i class="sprite prop" style="--x:3;--y:1"></i><i class="sprite prop" style="--x:1;--y:0"></i><i class="sprite prop" style="--x:0;--y:0"></i><i class="sprite prop" style="--x:3;--y:3"></i></div>
+</section>
+
+<section class="ground harbor">
+  <div class="wrap">
+    <div class="stage flip">
+      <div class="panel photo"><img src="img/shot-harbor.webp" width="1280" height="720" loading="lazy" alt="파도리가 서리 항구에서 물방울과 진화한 무기로 싸우는 게임 화면"></div>
+      <div>
+        <h3>서리 항구</h3>
+        <p>반짝이는 얼음 위에서는 쭈르륵 미끄러져요. 해적 펭귄을 조심하세요!</p>
+        <div class="crowd" aria-hidden="true"><i class="sprite ice-enemy wiggle" style="--x:0;--y:0"></i><i class="sprite ice-enemy wiggle" style="--x:2;--y:0"></i><i class="sprite ice-enemy wiggle" style="--x:0;--y:1"></i><i class="sprite ice-enemy wiggle" style="--x:2;--y:1"></i><i class="sprite ice-enemy wiggle" style="--x:0;--y:2"></i><i class="sprite ice-enemy wiggle" style="--x:2;--y:2"></i><i class="sprite ice-enemy wiggle" style="--x:0;--y:3"></i><i class="sprite ice-enemy wiggle" style="--x:2;--y:3"></i></div>
+      </div>
+    </div>
+    <ul class="bosses">
+      <li><i class="sprite ice-boss" style="--x:0;--y:0"></i><span>바다코끼리 선장</span></li>
+      <li><i class="sprite ice-boss" style="--x:0;--y:1"></i><span>설산 곰</span></li>
+      <li><i class="sprite ice-boss" style="--x:0;--y:2"></i><span>심해 문어</span></li>
+      <li><i class="sprite ice-boss" style="--x:0;--y:3"></i><span>서리날개 부엉이</span></li>
+    </ul>
+  </div>
+  <div class="edge" aria-hidden="true"><i class="sprite ice-prop" style="--x:0;--y:0"></i><i class="sprite ice-prop" style="--x:1;--y:2"></i><i class="sprite ice-prop" style="--x:0;--y:1"></i><i class="sprite ice-prop" style="--x:3;--y:3"></i><i class="sprite ice-prop" style="--x:2;--y:3"></i><i class="sprite ice-prop" style="--x:3;--y:1"></i><i class="sprite ice-prop" style="--x:1;--y:1"></i><i class="sprite ice-prop" style="--x:0;--y:0"></i></div>
+</section>
+
+<section class="ground ruins">
+  <div class="wrap">
+    <div class="stage">
+      <div class="panel photo"><img src="img/shot-ruins.webp" width="1280" height="720" loading="lazy" alt="멍기사가 잿불 유적에서 홍염 사자의 빨간 경고를 피하는 게임 화면"></div>
+      <div>
+        <h3>잿불 유적</h3>
+        <p>바닥의 불구덩이를 밟으면 앗 뜨거워요! 가장 어려운 곳이에요.</p>
+        <div class="crowd" aria-hidden="true"><i class="sprite ember-enemy wiggle" style="--x:0;--y:0"></i><i class="sprite ember-enemy wiggle" style="--x:2;--y:0"></i><i class="sprite ember-enemy wiggle" style="--x:0;--y:1"></i><i class="sprite ember-enemy wiggle" style="--x:2;--y:1"></i><i class="sprite ember-enemy wiggle" style="--x:0;--y:2"></i><i class="sprite ember-enemy wiggle" style="--x:2;--y:2"></i><i class="sprite ember-enemy wiggle" style="--x:0;--y:3"></i><i class="sprite ember-enemy wiggle" style="--x:2;--y:3"></i></div>
+      </div>
+    </div>
+    <ul class="bosses">
+      <li><i class="sprite ember-boss" style="--x:0;--y:0"></i><span>화산 거북</span></li>
+      <li><i class="sprite ember-boss" style="--x:0;--y:1"></i><span>가면술사</span></li>
+      <li><i class="sprite ember-boss" style="--x:0;--y:2"></i><span>홍염 사자</span></li>
+      <li><i class="sprite ember-boss" style="--x:0;--y:3"></i><span>흑요석 거신</span></li>
+    </ul>
+  </div>
+  <div class="edge" aria-hidden="true"><i class="sprite ember-prop" style="--x:0;--y:0"></i><i class="sprite ember-prop" style="--x:1;--y:1"></i><i class="sprite ember-prop" style="--x:1;--y:2"></i><i class="sprite ember-prop" style="--x:0;--y:1"></i><i class="sprite ember-prop" style="--x:3;--y:3"></i><i class="sprite ember-prop" style="--x:0;--y:2"></i><i class="sprite ember-prop" style="--x:2;--y:1"></i><i class="sprite ember-prop" style="--x:0;--y:0"></i></div>
+</section>
+
+<section class="ground forest">
+  <div class="wrap">
+    <div class="trail" aria-hidden="true"><i class="sprite drop" style="--x:3;--y:0"></i><i class="sprite shot" style="--x:3;--y:1"></i><i class="sprite shot" style="--x:3;--y:1"></i><i class="sprite drop" style="--x:3;--y:0"></i><i class="sprite shot" style="--x:3;--y:1"></i><i class="sprite shot" style="--x:3;--y:1"></i><i class="sprite drop" style="--x:3;--y:0"></i></div>
+    <h2>무기가 쑥쑥 자라요</h2>
+    <p>무기를 5레벨까지 키우고 짝꿍 장신구를 챙긴 뒤 보물상자를 열면, 짠! 진화해요.</p>
+    <ul class="recipes">
+    <li class="panel"><div aria-hidden="true"><i class="sprite weapon" style="--x:0;--y:0"></i>+<i class="sprite trinket" style="--x:0;--y:0"></i><span>→</span><i class="sprite weapon grown" style="--x:0;--y:2"></i></div><b>별의 왕홀</b><small>별 지팡이 + 별모자</small></li>
+    <li class="panel"><div aria-hidden="true"><i class="sprite weapon" style="--x:1;--y:0"></i>+<i class="sprite trinket" style="--x:1;--y:0"></i><span>→</span><i class="sprite weapon grown" style="--x:1;--y:2"></i></div><b>불사조의 불꽃</b><small>불꽃 지팡이 + 루비 반지</small></li>
+    <li class="panel"><div aria-hidden="true"><i class="sprite weapon" style="--x:2;--y:0"></i>+<i class="sprite trinket" style="--x:2;--y:0"></i><span>→</span><i class="sprite weapon grown" style="--x:2;--y:2"></i></div><b>빙하의 검</b><small>얼음 단검 + 눈꽃 부적</small></li>
+    <li class="panel"><div aria-hidden="true"><i class="sprite weapon" style="--x:3;--y:0"></i>+<i class="sprite trinket" style="--x:3;--y:0"></i><span>→</span><i class="sprite weapon grown" style="--x:3;--y:2"></i></div><b>폭풍 마법서</b><small>번개 마법서 + 모래시계</small></li>
+    <li class="panel"><div aria-hidden="true"><i class="sprite weapon" style="--x:0;--y:1"></i>+<i class="sprite trinket" style="--x:0;--y:1"></i><span>→</span><i class="sprite weapon grown" style="--x:0;--y:3"></i></div><b>질풍의 활</b><small>새잎 활 + 바람 깃털</small></li>
+    <li class="panel"><div aria-hidden="true"><i class="sprite weapon" style="--x:1;--y:1"></i>+<i class="sprite trinket" style="--x:1;--y:1"></i><span>→</span><i class="sprite weapon grown" style="--x:1;--y:3"></i></div><b>월식의 칼날</b><small>초승달 칼날 + 은거울</small></li>
+    <li class="panel"><div aria-hidden="true"><i class="sprite weapon" style="--x:2;--y:1"></i>+<i class="sprite trinket" style="--x:2;--y:1"></i><span>→</span><i class="sprite weapon grown" style="--x:2;--y:3"></i></div><b>가시 폭탄</b><small>폭탄 + 힘의 장갑</small></li>
+    <li class="panel"><div aria-hidden="true"><i class="sprite weapon" style="--x:3;--y:1"></i>+<i class="sprite trinket" style="--x:3;--y:1"></i><span>→</span><i class="sprite weapon grown" style="--x:3;--y:3"></i></div><b>천사의 방울</b><small>고양이 방울 + 하트 펜던트</small></li>
+    </ul>
+  </div>
+</section>
+
+<section class="ground harbor">
+  <div class="wrap">
+    <div class="stage flip">
+      <div class="panel photo"><img src="img/shot-together.webp" width="1280" height="720" loading="lazy" alt="별냥이가 쓰러진 멍기사 곁을 지키며 살리는 게임 화면"></div>
+      <div>
+        <h2>둘이면 더 신나요</h2>
+        <p>여덟 글자 방 코드만 알려 주면 친구가 뿅 들어와요. 친구가 쓰러지면 옆에 4초만 있어 주세요. 벌떡 일어날 거예요!</p>
+        <p>아직은 같은 와이파이에 있는 친구와만 할 수 있어요.</p>
+        <div class="pals" aria-hidden="true"><i class="sprite hero" style="--x:3;--y:3"></i><i class="sprite dog" style="--x:3;--y:3"></i></div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<div class="end">
+  <div class="wrap">
+    <i class="sprite hero sleepy" style="--x:2;--y:3"></i>
+    <p class="cry">자면 안 돼요, 별냥이!</p>
+    <a class="button" href="download/">깨우러 가기<i class="sprite shot paw" style="--x:3;--y:1"></i></a>
+    <footer>
+      <p>시험판 0.1.0 · 맥, 윈도우, 리눅스</p>
+      <p>만든 사람 노현웅 · 글씨체 <a href="fonts/OFL.txt">주아체</a></p>
+    </footer>
+  </div>
+</div>
+</body>
+</html>
