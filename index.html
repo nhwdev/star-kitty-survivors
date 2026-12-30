@@ -23,7 +23,7 @@
   <i class="sprite shot shooting" style="left:34%;top:2%;animation-delay:-4s"></i>
   <div class="title">
     <h1><picture><source media="(max-width: 600px)" srcset="img/logo-stacked.webp" width="960" height="506"><img src="img/logo.webp" width="1200" height="450" alt="별밤 원정대"></picture></h1>
-    <p>별냥이, 파도리, 멍기사와<br>별밤 원정을 떠나요!<br>몰려오는 꼬마 괴물들을 피해<br>15분만 버텨 봐요.</p>
+    <p>대원님, 기다렸다냥!<br>꼬마 괴물들이 몰려온다냥.<br>딱 15분만 같이 뛰자냥!</p>
     <a class="button" href="download/">원정대 합류하기<i class="sprite shot paw" style="--x:3;--y:1"></i></a>
   </div>
 </header>
@@ -37,7 +37,7 @@
 <section class="ground forest">
   <div class="wrap">
     <h2>진짜 이렇게 놀아요</h2>
-    <p>요리조리 피하기만 하세요. 공격은 저절로 나가요!</p>
+    <p class="say"><i class="sprite duck" style="--x:0;--y:0" aria-hidden="true"></i><span>요리조리 피하기만 해라꽥! 공격은 저절로 나간다꽥!</span></p>
     <div class="screen">
       <i class="sprite prop beside" style="--x:0;--y:2;left:-128px"></i><i class="sprite prop beside" style="--x:1;--y:1;right:-132px"></i>
       <div class="panel gold"><video src="media/play.mp4" poster="media/poster.webp" width="1280" height="720" muted loop playsinline preload="metadata" aria-label="별을 쏘며 괴물 떼를 피하고, 무기를 고르고, 보스를 물리치고, 쓰러진 친구를 살리는 실제 게임 영상"></video></div>
@@ -53,18 +53,21 @@
     <p>친구를 콕 눌러 보세요!</p>
     <div class="cards">
     <button class="card" type="button">
+      <span class="bubble">별은 내가 쏜다냥!</span>
       <i class="sprite hero friend walk" style="--x:0;--y:0"></i>
       <strong>별냥이</strong>
       <em>별을 쏘는 꼬마 마법사</em>
       <span class="skill"><i class="sprite special" style="--x:0;--y:0"></i><span><b>별빛탄</b>가까운 적을 따라가는 별을 쏴요</span></span>
     </button>
     <button class="card" type="button">
+      <span class="bubble">물방울 받아라꽥!</span>
       <i class="sprite duck friend walk" style="--x:0;--y:0"></i>
       <strong>파도리</strong>
       <em>물방울을 날리는 꼬마 선원</em>
       <span class="skill"><i class="sprite special" style="--x:1;--y:0"></i><span><b>물방울</b>여러 적을 뚫고 밀어내요</span></span>
     </button>
     <button class="card" type="button">
+      <span class="bubble">내 뒤에 서시오멍!</span>
       <i class="sprite dog friend walk" style="--x:0;--y:0"></i>
       <strong>멍기사</strong>
       <em>검을 휘두르는 꼬마 기사</em>
@@ -83,7 +86,7 @@
       <div class="panel photo"><img src="img/shot-forest.webp" width="1280" height="720" loading="lazy" alt="별냥이가 달빛 숲에서 별을 쏘며 슬라임을 피하는 게임 화면"></div>
       <div>
         <h3>달빛 숲</h3>
-        <p>슬라임과 꼬마 유령이 사는 곳이에요. 처음이라면 여기서 시작해요.</p>
+        <p class="say"><i class="sprite hero" style="--x:0;--y:0" aria-hidden="true"></i><span>슬라임이랑 꼬마 유령이 산다냥. 처음이면 여기부터 가자냥!</span></p>
         <div class="crowd" aria-hidden="true"><i class="sprite enemy wiggle" style="--x:0;--y:0"></i><i class="sprite enemy wiggle" style="--x:2;--y:0"></i><i class="sprite enemy wiggle" style="--x:0;--y:1"></i><i class="sprite enemy wiggle" style="--x:2;--y:1"></i><i class="sprite enemy wiggle" style="--x:0;--y:2"></i><i class="sprite enemy wiggle" style="--x:2;--y:2"></i><i class="sprite enemy wiggle" style="--x:0;--y:3"></i><i class="sprite enemy wiggle" style="--x:2;--y:3"></i></div>
       </div>
     </div>
@@ -103,7 +106,7 @@
       <div class="panel photo"><img src="img/shot-harbor.webp" width="1280" height="720" loading="lazy" alt="파도리가 서리 항구에서 물방울과 진화한 무기로 싸우는 게임 화면"></div>
       <div>
         <h3>서리 항구</h3>
-        <p>반짝이는 얼음 위에서는 쭈르륵 미끄러져요. 해적 펭귄을 조심하세요!</p>
+        <p class="say"><i class="sprite duck" style="--x:0;--y:0" aria-hidden="true"></i><span>얼음 바닥이 쭈르륵 미끄럽다꽥! 해적 펭귄을 조심해라꽥!</span></p>
         <div class="crowd" aria-hidden="true"><i class="sprite ice-enemy wiggle" style="--x:0;--y:0"></i><i class="sprite ice-enemy wiggle" style="--x:2;--y:0"></i><i class="sprite ice-enemy wiggle" style="--x:0;--y:1"></i><i class="sprite ice-enemy wiggle" style="--x:2;--y:1"></i><i class="sprite ice-enemy wiggle" style="--x:0;--y:2"></i><i class="sprite ice-enemy wiggle" style="--x:2;--y:2"></i><i class="sprite ice-enemy wiggle" style="--x:0;--y:3"></i><i class="sprite ice-enemy wiggle" style="--x:2;--y:3"></i></div>
       </div>
     </div>
@@ -123,7 +126,7 @@
       <div class="panel photo"><img src="img/shot-ruins.webp" width="1280" height="720" loading="lazy" alt="멍기사가 잿불 유적에서 홍염 사자의 빨간 경고를 피하는 게임 화면"></div>
       <div>
         <h3>잿불 유적</h3>
-        <p>바닥의 불구덩이를 밟으면 앗 뜨거워요! 가장 어려운 곳이에요.</p>
+        <p class="say"><i class="sprite dog" style="--x:0;--y:0" aria-hidden="true"></i><span>불구덩이를 밟으면 앗 뜨겁소멍! 가장 험한 곳이오멍.</span></p>
         <div class="crowd" aria-hidden="true"><i class="sprite ember-enemy wiggle" style="--x:0;--y:0"></i><i class="sprite ember-enemy wiggle" style="--x:2;--y:0"></i><i class="sprite ember-enemy wiggle" style="--x:0;--y:1"></i><i class="sprite ember-enemy wiggle" style="--x:2;--y:1"></i><i class="sprite ember-enemy wiggle" style="--x:0;--y:2"></i><i class="sprite ember-enemy wiggle" style="--x:2;--y:2"></i><i class="sprite ember-enemy wiggle" style="--x:0;--y:3"></i><i class="sprite ember-enemy wiggle" style="--x:2;--y:3"></i></div>
       </div>
     </div>
@@ -161,7 +164,8 @@
       <div class="panel photo"><img src="img/shot-together.webp" width="1280" height="720" loading="lazy" alt="별냥이가 쓰러진 멍기사 곁을 지키며 살리는 게임 화면"></div>
       <div>
         <h2>둘이면 더 신나요</h2>
-        <p>여덟 글자 방 코드만 알려 주면 친구가 뿅 들어와요. 친구가 쓰러지면 옆에 4초만 있어 주세요. 벌떡 일어날 거예요!</p>
+        <p class="say"><i class="sprite dog" style="--x:0;--y:0" aria-hidden="true"></i><span>쓰러진 친구 곁을 4초만 지켜 주시오멍! 벌떡 일어날 것이오멍!</span></p>
+        <p>여덟 글자 방 코드만 알려 주면 친구가 뿅 들어와요.</p>
         <p>아직은 같은 와이파이에 있는 친구와만 할 수 있어요.</p>
         <div class="pals" aria-hidden="true"><i class="sprite hero" style="--x:3;--y:3"></i><i class="sprite dog" style="--x:3;--y:3"></i></div>
       </div>
@@ -173,10 +177,10 @@
 <div class="end">
   <div class="wrap">
     <div class="pals" aria-hidden="true"><i class="sprite duck" style="--x:3;--y:3"></i><i class="sprite hero" style="--x:3;--y:3"></i><i class="sprite dog" style="--x:3;--y:3"></i></div>
-    <p class="cry">원정대가 기다려요!</p>
+    <p class="cry">대원님 자리 비워 뒀다냥!</p>
     <a class="button" href="download/">원정대 합류하기<i class="sprite shot paw" style="--x:3;--y:1"></i></a>
     <footer>
-      <p class="sns"><a href="https://www.youtube.com/@starry_pals">유튜브</a> · <a href="https://www.tiktok.com/@starry_pals">틱톡</a> · <a href="https://x.com/starry_pals">X</a></p>
+      <p class="sns"><a href="https://www.youtube.com/@starry_pals">유튜브</a> · <a href="https://www.instagram.com/starry.pals/">인스타그램</a> · <a href="https://www.tiktok.com/@starry_pals">틱톡</a> · <a href="https://x.com/starry_pals">X</a></p>
       <p>시험판 0.2.0 · 안드로이드, 맥, 윈도우, 리눅스</p>
       <p>만든 사람 노현웅 · 글씨체 <a href="fonts/OFL.txt">주아체</a></p>
     </footer>
