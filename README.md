@@ -1,12 +1,12 @@
 # 별냥이의 밤샘 대소동
 
-[![별냥이, 파도리, 멍기사가 밤 숲을 달리는 그림](img/share.jpg)](https://starcat.noh.work/)
+[![별냥이, 파도리, 멍기사가 밤 숲을 달리는 그림](img/share.jpg)](https://starrypals.noh.work/)
 
 오늘 밤은 잠 못 자요! 몰려오는 꼬마 괴물들을 피해 15분을 버티는 귀여운 액션 게임이에요.
 혼자서도, 같은 와이파이에 있는 친구와 둘이서도 할 수 있어요.
 
-- 소개: https://starcat.noh.work/
-- 받기: https://starcat.noh.work/download/
+- 소개: https://starrypals.noh.work/
+- 받기: https://starrypals.noh.work/download/
 
 아직 시험판이에요. 맥에서 가장 많이 해 봤고, 윈도우와 리눅스는 진짜 컴퓨터에서 아직 다 확인하지 못했어요.
 안드로이드 폰에서도 할 수 있어요. 아직 가상 폰에서만 해 봤어요.
