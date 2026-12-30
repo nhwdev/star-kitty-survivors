@@ -224,6 +224,7 @@ h2 + p {
 .recipes li { text-align: center; }
 .recipes div { display: flex; align-items: center; justify-content: center; gap: 0.2rem; color: var(--soft); font-size: 1.3rem; line-height: 1; }
 .recipes .sprite { --size: 44px; }
+.recipes .secret { width: 44px; font-style: normal; font-size: 2rem; color: var(--gold); text-align: center; }
 .recipes .grown { --size: 68px; transition: scale 0.2s cubic-bezier(0.3, 1.8, 0.5, 1); }
 .recipes li:hover { --frame: url(../img/gold-panel.png); }
 .recipes li:hover .grown { scale: 1.2; }
@@ -292,7 +293,7 @@ footer { margin-top: 3.5rem; color: var(--soft); font-size: 1rem; line-height: 1
   .crowd { grid-template-columns: repeat(4, 72px); }
   .recipes { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.7rem; }
   .recipes li { border-width: 16px; }
-  .recipes .grown { margin: 0 34px; }
+  .recipes .grown { margin: 0 calc(50% - 34px); }
   .recipes .grown { order: -1; }
   .recipes div { flex-wrap: wrap; }
   .recipes div span { display: none; }
