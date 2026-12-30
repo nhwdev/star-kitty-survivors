@@ -8,7 +8,7 @@
 - 소개: https://starrypals.noh.work/
 - 받기: https://starrypals.noh.work/download/
 
-아직 시험판이에요. 이름이 별밤 원정대로 바뀌었지만 지금 시험판은 아직 옛 이름으로 보여요.
+아직 시험판이에요. 지금 버전은 0.2.0이에요.
 맥에서 가장 많이 해 봤고, 윈도우와 리눅스는 진짜 컴퓨터에서 아직 다 확인하지 못했어요.
 안드로이드 폰에서도 할 수 있어요. 아직 가상 폰에서만 해 봤어요.
 잘 안 되면 [여기에 알려 주세요](https://github.com/nhwdev/star-kitty-survivors/issues).
