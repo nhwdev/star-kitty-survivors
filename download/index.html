@@ -12,6 +12,9 @@
 <meta property="og:image" content="https://starrypals.noh.work/img/share.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#160b2e">
+<link rel="canonical" href="https://starrypals.noh.work/download/">
+<link rel="alternate" hreflang="ko" href="https://starrypals.noh.work/download/">
+<link rel="alternate" hreflang="en" href="https://starrypals.noh.work/en/download/">
 <link rel="icon" href="../img/icon.png">
 <link rel="preload" href="../fonts/jua.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../css/style.css">
@@ -24,7 +27,16 @@
     <h1>원정대 합류하기</h1>
     <p>내 폰이나 컴퓨터에 맞는 친구를 골라 주세요. 아직 시험판이에요.</p>
     <p class="renamed">새 버전 0.3.0이 나왔어요! 전에 받은 0.2.0과는 함께할 수 없으니, 친구와 둘 다 새로 받아 주세요.</p>
-    <div class="panel gold phone" hidden>아이폰과 아이패드에서는 아직 할 수 없어요. 이 주소를 안드로이드 폰이나 컴퓨터에서 열어 주세요!</div>
+    <div class="panel gold phone" id="iphone" hidden>
+      <p>아이폰과 아이패드에서는 아직 할 수 없어요. 주소를 복사해 안드로이드 폰이나 컴퓨터에서 열어 주세요!</p>
+      <code class="address">starrypals.noh.work/download/</code>
+      <button class="button mint copy" type="button" data-done="복사했어요!">주소 복사하기</button>
+    </div>
+    <div class="panel gold phone" id="in-app" hidden>
+      <p>앱 안에서 열면 파일이 안 받아질 수 있어요. 메뉴에서 <b>다른 브라우저로 열기</b>를 누르거나, 주소를 복사해 크롬이나 삼성 인터넷에 붙여 넣어 주세요.</p>
+      <code class="address">starrypals.noh.work/download/</code>
+      <button class="button mint copy" type="button" data-done="복사했어요!">주소 복사하기</button>
+    </div>
     <div class="cards systems">
     <div class="card system" id="android">
       <i class="sprite enemy friend wiggle" style="--x:0;--y:0"></i>
@@ -114,7 +126,7 @@
       <ul>
         <li>지금은 맥에서 가장 많이 해 봤어요. 윈도우와 리눅스는 진짜 컴퓨터에서 아직 다 확인하지 못했어요.</li>
         <li>안드로이드는 컴퓨터 속 가상 폰에서만 해 봤어요. 진짜 폰에서 느리거나 뜨거워지거나 소리가 이상하면 꼭 알려 주세요!</li>
-        <li>잘 안 되면 <a href="https://github.com/nhwdev/starry-pals/issues">여기에 알려 주세요</a>.</li>
+        <li>잘 됐는지, 안 됐는지 <a href="https://forms.gle/PtVJMeNEePFHCbAW6">여기에 들려주세요</a>. 가입하지 않아도 되고, 콕콕 고르기만 하면 돼요.</li>
       </ul>
     </section>
     <details class="panel how">
@@ -131,7 +143,8 @@
 <div class="end" style="padding-top:3rem">
   <div class="wrap">
     <footer style="margin-top:0">
-      <p class="sns"><a href="https://www.youtube.com/@starry_pals">유튜브</a> · <a href="https://www.instagram.com/starry.pals/">인스타그램</a> · <a href="https://www.facebook.com/profile.php?id=61598037190096">페이스북</a> · <a href="https://www.tiktok.com/@starry_pals">틱톡</a> · <a href="https://x.com/starry_pals">X</a></p>
+      <p class="sns"><a href="https://www.youtube.com/@starry_pals">유튜브</a> · <a href="https://www.instagram.com/starry.pals/">인스타그램</a> · <a href="https://www.facebook.com/starrypals">페이스북</a> · <a href="https://www.tiktok.com/@starry_pals">틱톡</a> · <a href="https://x.com/starry_pals">X</a></p>
+      <p><a href="../en/download/" lang="en" hreflang="en">English</a></p>
       <p>시험판 0.3.0 · 만든 사람 노현웅 · 글씨체 <a href="../fonts/OFL.txt">주아체</a></p>
     </footer>
   </div>

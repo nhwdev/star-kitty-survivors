@@ -28,8 +28,9 @@ for (const card of document.querySelectorAll("button.card")) {
 const film = document.querySelector("video");
 if (film) {
   const button = document.querySelector(".film-button");
+  const words = document.documentElement.lang === "en" ? ["Play", "Pause"] : ["재생하기", "멈추기"];
   let stopped = still;
-  const label = () => (button.textContent = film.paused ? "재생하기" : "멈추기");
+  const label = () => (button.textContent = words[film.paused ? 0 : 1]);
   film.addEventListener("play", label);
   film.addEventListener("pause", label);
   label();
@@ -48,9 +49,25 @@ if (document.querySelector(".system")) {
   const agent = navigator.userAgent;
   const apple = /iPhone|iPad|iPod/.test(agent) || (/Mac/.test(agent) && navigator.maxTouchPoints > 1);
   const mine = /Android/.test(agent) ? "android" : /Windows/.test(agent) ? "windows" : /Mac/.test(agent) ? "mac" : /Linux|X11/.test(agent) ? "linux" : "";
-  if (apple) document.querySelector(".phone").hidden = false;
-  else if (mine) {
+  // 앱 안에서 열면 파일이 안 받아질 수 있어서, 다른 브라우저로 여는 방법을 알려 줍니다.
+  const inApp = /Instagram|FBAN|FBAV|FB_IAB|musical_ly|BytedanceWebview|TikTok|KAKAOTALK|NAVER\(inapp|\bLine\/|Twitter/i.test(agent);
+  if (apple) document.getElementById("iphone").hidden = false;
+  else if (inApp) document.getElementById("in-app").hidden = false;
+  if (mine && !apple) {
     document.getElementById(mine).classList.add("mine");
     document.querySelector(".hows").prepend(document.getElementById(`how-${mine}`));
   }
+}
+
+// 주소를 복사합니다. 복사를 막는 앱에서는 주소를 골라 두어 직접 복사할 수 있게 합니다.
+for (const button of document.querySelectorAll(".copy")) {
+  button.addEventListener("click", async () => {
+    const address = button.previousElementSibling;
+    try {
+      await navigator.clipboard.writeText(`https://${address.textContent}`);
+      button.textContent = button.dataset.done;
+    } catch {
+      getSelection().selectAllChildren(address);
+    }
+  });
 }

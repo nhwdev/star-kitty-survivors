@@ -124,6 +124,8 @@ h2 + p {
 .title { position: absolute; left: 5%; top: 3%; }
 .title h1 { width: min(45vw, 80svh); }
 .title h1 img { width: 100%; image-rendering: auto; }
+.title .name { display: block; font-size: clamp(2.2rem, 5vw, 5rem); color: var(--gold); line-height: 1; margin: 0 0 0.25em 0.25em; }
+.title .note { display: block; margin: 0 0 0.8rem 1.4em; font-size: 1.05rem; color: var(--mint); -webkit-text-stroke: 0.25em #071052; paint-order: stroke fill; }
 .title p {
   margin: 0 0 3%; padding-left: 1.2em; max-width: 19em; font-size: clamp(1.05rem, 1.75vw, 1.7rem); line-height: 1.45;
   -webkit-text-stroke: 0.25em #071052; paint-order: stroke fill;
@@ -239,6 +241,15 @@ h2 + p {
 .end .cry { font-size: clamp(2rem, 5vw, 3.25rem); color: var(--gold); margin-bottom: 1.6rem; }
 footer { margin-top: 3.5rem; color: var(--soft); font-size: 1rem; line-height: 1.8; }
 
+.end .tell { margin-top: 1.4rem; font-size: 1.2rem; }
+
+/* ── 없는 주소 ── */
+.lost { min-height: 100svh; text-align: center; }
+.lost .pals { display: flex; justify-content: center; margin: 1.4rem 0; }
+.lost .say { margin-top: 1.4rem; }
+.lost .button { display: inline-flex; }
+.lost .button + p { margin-top: 1.4rem; }
+
 /* ── 다운로드 ── */
 .start { padding-top: 2.2rem; }
 .home { display: inline-flex; align-items: center; gap: 0.5rem; color: #fff; text-decoration: none; line-height: 1; -webkit-text-stroke: 0.3em var(--plum); paint-order: stroke fill; }
@@ -248,6 +259,9 @@ footer { margin-top: 3.5rem; color: var(--soft); font-size: 1rem; line-height: 1
 .start .renamed { font-size: 1.05rem; color: var(--mint); }
 .systems { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 .phone { margin: 1.6rem auto 0; max-width: 36rem; text-align: center; }
+.phone b { font-weight: 400; color: var(--mint); }
+.phone .address { display: block; margin: 0.8rem 0; font: inherit; color: var(--gold); user-select: all; }
+.phone .button { font-size: 1.3rem; }
 .system { cursor: default; position: relative; }
 .system:hover { transform: none; border-image-source: url(../img/violet-slot.png); }
 .system.mine, .system.mine:hover { border-image-source: url(../img/gold-slot.png); }
@@ -284,6 +298,9 @@ footer { margin-top: 3.5rem; color: var(--soft); font-size: 1rem; line-height: 1
   .top { height: 177.7vw; background-image: url(../img/trio-tall.webp); background-position: 50% 100%; }
   .title { inset: 10% 0 3%; text-align: center; }
   .title h1 { width: 74vw; margin-inline: auto; }
+  .title .name { margin: 0; font-size: 1.9rem; }
+  .title h1:has(.name) + p { font-size: 1.05rem; line-height: 1.35; margin-top: 1%; }
+  .title .note { margin: 0.2rem 0 0; font-size: 0.95rem; }
   .title p { margin: 2% auto 0; padding: 0; font-size: 1.15rem; max-width: 17em; }
   .title .button { position: absolute; bottom: 0; left: 50%; translate: -50%; }
   .ground { padding: 3.6rem 0; }
