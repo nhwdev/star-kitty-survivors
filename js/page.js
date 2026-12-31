@@ -1,4 +1,10 @@
 const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const agent = navigator.userAgent;
+const apple = /iPhone|iPad|iPod/.test(agent) || (/Mac/.test(agent) && navigator.maxTouchPoints > 1);
+
+// 아이폰과 아이패드에서는 아직 할 수 없다는 것을 첫 버튼 아래에서 알려 줍니다.
+const sorry = document.querySelector(".apple");
+if (sorry && apple) sorry.hidden = false;
 
 // 누르면 폴짝 뛰고 별이 터집니다.
 function burst(x, y) {
@@ -46,8 +52,6 @@ if (film) {
 
 // 보고 있는 폰이나 컴퓨터에 맞는 칸을 금색으로 알려 주고, 켜는 방법도 맨 앞에 놓습니다.
 if (document.querySelector(".system")) {
-  const agent = navigator.userAgent;
-  const apple = /iPhone|iPad|iPod/.test(agent) || (/Mac/.test(agent) && navigator.maxTouchPoints > 1);
   const mine = /Android/.test(agent) ? "android" : /Windows/.test(agent) ? "windows" : /Mac/.test(agent) ? "mac" : /Linux|X11/.test(agent) ? "linux" : "";
   // 앱 안에서 열면 파일이 안 받아질 수 있어서, 다른 브라우저로 여는 방법을 알려 줍니다.
   const inApp = /Instagram|FBAN|FBAV|FB_IAB|musical_ly|BytedanceWebview|TikTok|KAKAOTALK|NAVER\(inapp|\bLine\/|Twitter/i.test(agent);

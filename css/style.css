@@ -143,6 +143,7 @@ h2 + p {
   margin: 0 0 3%; padding-left: 1.2em; max-width: 19em; font-size: clamp(1.05rem, 1.75vw, 1.7rem); line-height: 1.45;
   -webkit-text-stroke: 0.25em #071052; paint-order: stroke fill;
 }
+.title .apple { width: fit-content; margin: 0.6rem 0 0; padding: 0.35em 0.9em; border-radius: 1em; background: #071052e0; font-size: 1.05rem; line-height: 1.35; color: var(--mint); -webkit-text-stroke: 0; }
 .shooting { --x: 0; --y: 0; --size: 44px; position: absolute; opacity: 0; animation: shoot 9s linear infinite; }
 @keyframes shoot {
   0% { transform: translate(0, 0) rotate(18deg); opacity: 0; }
@@ -222,8 +223,9 @@ h2 + p {
 .stage { display: grid; grid-template-columns: 1.1fr 1fr; gap: 2.4rem; align-items: center; }
 .stage.flip .photo { order: 2; }
 .stage h2 { text-align: left; }
-.stage h2 + p { margin-inline: 0; max-width: none; text-align: left; text-wrap: wrap; }
+.stage h2 + p { margin-inline: 0; max-width: none; text-align: left; }
 .stage h3 { font-size: clamp(2rem, 4.4vw, 3rem); color: #fff; }
+.stage p, .stage h2 + p { text-wrap: pretty; }
 .stage p { margin-top: 0.8rem; font-size: 1.2rem; -webkit-text-stroke: 0.3em var(--plum); paint-order: stroke fill; }
 .crowd { display: grid; grid-template-columns: repeat(8, 1fr); gap: 2px; margin: 1.2rem 0 0 -6px; }
 .crowd .sprite { width: 100%; }
@@ -237,6 +239,10 @@ h2 + p {
 .edge { position: absolute; inset: auto 0 -26px; z-index: 1; display: flex; justify-content: space-between; align-items: flex-end; pointer-events: none; overflow: hidden; padding: 0 2vw; }
 .edge .sprite { --size: 112px; }
 
+/* ── 가운데 받기 버튼 ── */
+.join { text-align: center; padding-bottom: 1rem; }
+.join .button { margin-top: 1.4rem; }
+
 /* ── 진화 ── */
 .recipes { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1rem; margin: 2.4rem 0 0; padding: 0; list-style: none; }
 .recipes li { text-align: center; }
@@ -247,7 +253,7 @@ h2 + p {
 .recipes li:hover { --frame: url(../img/gold-panel.png); }
 .recipes li:hover .grown { scale: 1.2; }
 .recipes b { display: block; margin-top: 0.5rem; font-weight: 400; font-size: 1.3rem; line-height: 1.3; color: var(--gold); }
-.recipes small { font-size: 1rem; line-height: 1.4; color: var(--soft); display: block; }
+.recipes small { font-size: 1rem; line-height: 1.4; color: var(--soft); display: block; text-wrap: balance; }
 
 /* ── 깜짝 사건 ── */
 .wide { max-width: 860px; margin: 2.2rem auto 0; }
@@ -259,7 +265,7 @@ h2 + p {
 .end .pals .sprite { width: min(23vw, 160px); }
 @keyframes breathe { 50% { transform: scale(1.03, 0.96); } }
 .end .cry { font-size: clamp(2rem, 5vw, 3.25rem); color: var(--gold); margin-bottom: 1.6rem; }
-footer { margin-top: 3.5rem; color: var(--soft); font-size: 1rem; line-height: 1.8; }
+footer { margin-top: 3.5rem; color: var(--soft); font-size: 1rem; line-height: 1.8; text-wrap: balance; }
 
 .end .tell { margin-top: 1.4rem; font-size: 1.2rem; }
 
@@ -278,6 +284,7 @@ footer { margin-top: 3.5rem; color: var(--soft); font-size: 1rem; line-height: 1
 .start h1 { margin-top: 1.4rem; text-align: center; font-size: clamp(2.3rem, 6vw, 4rem); color: var(--gold); }
 .start h1 + p, .renamed { text-align: center; text-wrap: balance; font-size: 1.2rem; margin-top: 0.6rem; -webkit-text-stroke: 0.3em var(--plum); paint-order: stroke fill; }
 .start .renamed { font-size: 1.05rem; color: var(--mint); }
+.start .renamed.warn { color: var(--gold); }
 .systems { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 .phone { margin: 1.6rem auto 0; max-width: 36rem; text-align: center; }
 .phone b { font-weight: 400; color: var(--mint); }
@@ -300,6 +307,7 @@ footer { margin-top: 3.5rem; color: var(--soft); font-size: 1rem; line-height: 1
 .how p { margin: 1rem 0 0; }
 .how ol, .how ul { margin: 0.6rem 0 0; padding-left: 1.5rem; }
 .how li { margin: 0.35rem 0; }
+.how li, .how p { text-wrap: pretty; }
 .how li::marker { color: var(--mint); }
 .how b { font-weight: 400; color: var(--mint); }
 .how code { font: 0.85rem/1.5 ui-monospace, Menlo, Consolas, monospace; color: var(--soft); word-break: break-all; }
@@ -326,11 +334,14 @@ footer { margin-top: 3.5rem; color: var(--soft); font-size: 1rem; line-height: 1
   .title .note { margin: 0.2rem 0 0; font-size: 0.95rem; }
   .title p { margin: 2% auto 0; padding: 0; font-size: 1.15rem; max-width: 17em; }
   .title .button { position: absolute; bottom: 0; left: 50%; translate: -50%; }
+  .title .apple { position: absolute; inset: auto 0 0; margin: 0 auto; padding: 0.35em 0.9em; max-width: none; font-size: 1rem; white-space: nowrap; }
+  .title:has(.apple:not([hidden])) .button { bottom: 3.8rem; }
   .ground { padding: 3.6rem 0; }
   .wrap { width: calc(100% - 1.5rem); }
   .panel { border-width: 20px; }
   .bosses { grid-template-columns: repeat(2, 1fr); }
-  .crowd { grid-template-columns: repeat(4, 72px); }
+  .crowd { grid-template-columns: repeat(4, 1fr); margin-left: 0; }
+  .crowd .sprite { width: min(100%, 96px); margin: auto; }
   .recipes { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.7rem; }
   .recipes li { border-width: 16px; }
   .recipes .grown { margin: 0 calc(50% - 34px); }
