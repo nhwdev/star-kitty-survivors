@@ -58,20 +58,34 @@ h2 + p {
 .hero { --sheet: url(../img/hero.webp); }
 .duck { --sheet: url(../img/duck.webp); }
 .dog { --sheet: url(../img/dog.webp); }
+.bear { --sheet: url(../img/honeybear.webp); }
 .enemy { --sheet: url(../img/enemies.webp); }
 .ice-enemy { --sheet: url(../img/ice-enemies.webp); }
 .ember-enemy { --sheet: url(../img/ember-enemies.webp); }
+.garden-enemy { --sheet: url(../img/garden-enemies.webp); }
+.tower-enemy { --sheet: url(../img/tower-enemies.webp); }
 .prop { --sheet: url(../img/props.webp); }
 .ice-prop { --sheet: url(../img/ice-props.webp); }
 .ember-prop { --sheet: url(../img/ember-props.webp); }
+.garden-prop { --sheet: url(../img/garden-props.webp); }
+.tower-prop { --sheet: url(../img/tower-props.webp); }
 .boss { --sheet: url(../img/bosses.webp); }
 .ice-boss { --sheet: url(../img/ice-bosses.webp); }
 .ember-boss { --sheet: url(../img/ember-bosses.webp); }
+.garden-boss { --sheet: url(../img/garden-bosses.webp); }
+.tower-boss { --sheet: url(../img/tower-bosses.webp); }
 .weapon { --sheet: url(../img/weapons.webp); }
 .trinket { --sheet: url(../img/passives.webp); }
 .shot { --sheet: url(../img/shots.webp); }
 .drop { --sheet: url(../img/drops.webp); }
 .special { --sheet: url(../img/specials.webp); }
+.honey { --sheet: url(../img/honey.webp); }
+.raccoon { --sheet: url(../img/raccoon.webp); }
+/* 한 줄이나 세 줄짜리 그림판 */
+.merchant { --sheet: url(../img/merchant.webp); }
+.altar { --sheet: url(../img/altar.webp); }
+.row { background-size: 400% 100%; background-position-y: 0; }
+.rain { --sheet: url(../img/star-rain.webp); background-size: 400% 300%; background-position-y: 0; }
 
 /* 걷기는 한 줄의 네 그림, 괴물은 옆자리와 두 그림을 번갈아 보여 줍니다. */
 .walk { animation: walk 0.56s steps(4, jump-none) infinite; }
@@ -118,13 +132,12 @@ h2 + p {
   position: relative; overflow: hidden;
   height: min(56.3vw, 100svh);
   min-height: 420px;
-  background: #050b4a url(../img/trio-wide.webp) 50% 72% / cover;
+  background: #050b4a url(../img/quartet-wide.webp) 50% 72% / cover;
   image-rendering: pixelated;
 }
 .title { position: absolute; left: 5%; top: 3%; }
 .title h1 { width: min(45vw, 80svh); }
 .title h1 img { width: 100%; image-rendering: auto; }
-.title .name { display: block; font-size: clamp(2.2rem, 5vw, 5rem); color: var(--gold); line-height: 1; margin: 0 0 0.25em 0.25em; }
 .title .note { display: block; margin: 0 0 0.8rem 1.4em; font-size: 1.05rem; color: var(--mint); -webkit-text-stroke: 0.25em #071052; paint-order: stroke fill; }
 .title p {
   margin: 0 0 3%; padding-left: 1.2em; max-width: 19em; font-size: clamp(1.05rem, 1.75vw, 1.7rem); line-height: 1.45;
@@ -138,7 +151,7 @@ h2 + p {
   13%, 100% { transform: translate(48vw, 15.6vw) rotate(18deg); opacity: 0; }
 }
 
-/* ── 세 친구의 말풍선 ── */
+/* ── 친구들의 말풍선 ── */
 .bubble, .say span {
   position: relative; padding: 0.55em 1em; border: 3px solid var(--plum); border-radius: 1.3em;
   background: var(--ink); color: var(--plum); line-height: 1.4; -webkit-text-stroke: 0; text-wrap: balance;
@@ -156,6 +169,8 @@ h2 + p {
 .forest { --floor: url(../img/moon-meadow.webp); }
 .harbor { --floor: url(../img/frost-ice.webp); }
 .ruins { --floor: url(../img/ember-stone.webp); }
+.garden { --floor: url(../img/garden-grass.webp); }
+.tower { --floor: url(../img/tower-tiles.webp); }
 
 /* 친구들은 앞에서 뛰고, 괴물들은 뒤에서 쫓아옵니다. */
 .parade { position: relative; height: 170px; overflow: hidden; background: url(../img/moon-meadow.webp) 50% 0 / 627px; }
@@ -188,6 +203,7 @@ h2 + p {
   transition: transform 0.15s;
 }
 .card:hover, .card:focus-visible { border-image-source: url(../img/gold-slot.png); transform: translateY(-6px); }
+.friends { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 .card .friend { --size: 192px; }
 .card:hover .friend, .card:focus-visible .friend { animation: none; --x: 3; --y: 3; }
 .card strong { font-weight: 400; font-size: 1.9rem; line-height: 1.3; color: var(--gold); }
@@ -202,7 +218,7 @@ h2 + p {
 .spark { position: fixed; z-index: 9; --size: 30px; pointer-events: none; margin: -15px 0 0 -15px; animation: spark 0.7s ease-out forwards; }
 @keyframes spark { to { transform: translate(var(--dx), var(--dy)) rotate(200deg) scale(0.2); opacity: 0; } }
 
-/* ── 세 스테이지 ── */
+/* ── 스테이지 ── */
 .stage { display: grid; grid-template-columns: 1.1fr 1fr; gap: 2.4rem; align-items: center; }
 .stage.flip .photo { order: 2; }
 .stage h2 { text-align: left; }
@@ -232,6 +248,10 @@ h2 + p {
 .recipes li:hover .grown { scale: 1.2; }
 .recipes b { display: block; margin-top: 0.5rem; font-weight: 400; font-size: 1.3rem; line-height: 1.3; color: var(--gold); }
 .recipes small { font-size: 1rem; line-height: 1.4; color: var(--soft); display: block; }
+
+/* ── 깜짝 사건 ── */
+.wide { max-width: 860px; margin: 2.2rem auto 0; }
+.luck .sprite { --size: 128px; margin: auto; }
 
 /* ── 마지막 ── */
 .end { background: linear-gradient(#160b2e00, #160b2e 85%), url(../img/moon-meadow.webp) 50% 0 / 627px; text-align: center; padding: 5rem 0 2rem; image-rendering: pixelated; }
@@ -285,7 +305,7 @@ footer { margin-top: 3.5rem; color: var(--soft); font-size: 1rem; line-height: 1
 .how summary { cursor: pointer; font-size: 1.3rem; color: var(--gold); }
 
 @media (max-width: 1100px) {
-  .systems { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .systems, .friends { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 820px) {
   .stage { grid-template-columns: 1fr; gap: 1.4rem; }
@@ -293,13 +313,12 @@ footer { margin-top: 3.5rem; color: var(--soft); font-size: 1rem; line-height: 1
   .beside { display: none; }
 }
 @media (max-width: 600px) {
-  .systems { grid-template-columns: 1fr; }
+  .systems, .friends { grid-template-columns: 1fr; }
   .system.mine { order: -1; }
-  .top { height: 177.7vw; background-image: url(../img/trio-tall.webp); background-position: 50% 100%; }
+  .top { height: 177.7vw; background-image: url(../img/quartet-tall.webp); background-position: 50% 100%; }
   .title { inset: 10% 0 3%; text-align: center; }
   .title h1 { width: 74vw; margin-inline: auto; }
-  .title .name { margin: 0; font-size: 1.9rem; }
-  .title h1:has(.name) + p { font-size: 1.05rem; line-height: 1.35; margin-top: 1%; }
+  html[lang=en] .title p { font-size: 1.05rem; line-height: 1.35; margin-top: 1%; }
   .title .note { margin: 0.2rem 0 0; font-size: 0.95rem; }
   .title p { margin: 2% auto 0; padding: 0; font-size: 1.15rem; max-width: 17em; }
   .title .button { position: absolute; bottom: 0; left: 50%; translate: -50%; }

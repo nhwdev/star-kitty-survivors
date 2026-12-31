@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Starry Pals</title>
-<meta name="description" content="A cute pixel-art survival game. Dodge waves of little monsters for 15 minutes with Twinkle, Ripple and Sir Woof.">
+<meta name="description" content="A cute pixel-art survival game. Dodge waves of little monsters for 15 minutes with Twinkle, Ripple, Sir Woof and Honeybear.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Starry Pals">
-<meta property="og:description" content="A cute pixel-art survival game. Dodge waves of little monsters for 15 minutes with Twinkle, Ripple and Sir Woof.">
+<meta property="og:description" content="A cute pixel-art survival game. Dodge waves of little monsters for 15 minutes with Twinkle, Ripple, Sir Woof and Honeybear.">
 <meta property="og:url" content="https://starrypals.noh.work/en/">
 <meta property="og:image" content="https://starrypals.noh.work/img/share.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -25,16 +25,16 @@
   <i class="sprite shot shooting" style="left:8%;top:5%"></i>
   <i class="sprite shot shooting" style="left:34%;top:2%;animation-delay:-4s"></i>
   <div class="title">
-    <h1><picture><source media="(max-width: 600px)" srcset="../img/logo-stacked.webp" width="960" height="506"><img src="../img/logo.webp" width="1200" height="450" alt=""></picture><span class="name">Starry Pals</span></h1>
-    <p>There you are!<br>Little monsters are coming, meow!<br>Just survive 15 minutes with us!</p>
-    <small class="note">The game itself is in Korean for now.</small>
+    <h1><img src="../img/logo-en.webp" width="1200" height="450" alt="Starry Pals"></h1>
+    <p>There you are!<br>Little monsters are coming, meow!<br>Just survive 15 minutes!</p>
+    <small class="note">The game is in Korean for now.</small>
     <a class="button" href="download/">Join the party<i class="sprite shot paw" style="--x:3;--y:1"></i></a>
   </div>
 </header>
 
 <div class="parade" aria-hidden="true">
   <i class="sprite prop scenery" style="--x:0;--y:0;left:4%;--size:128px"></i><i class="sprite prop scenery" style="--x:1;--y:1;left:22%;--size:80px"></i><i class="sprite prop scenery" style="--x:0;--y:2;left:47%;--size:110px"></i><i class="sprite prop scenery" style="--x:2;--y:1;left:66%;--size:84px"></i><i class="sprite prop scenery" style="--x:0;--y:0;right:3%;--size:128px"></i>
-  <div class="runners"><i class="sprite enemy wiggle" style="--x:2;--y:0"></i><i class="sprite enemy wiggle" style="--x:2;--y:1"></i><i class="sprite enemy wiggle" style="--x:0;--y:2"></i><i class="sprite enemy fly" style="--x:0;--y:0"></i><i class="gap"></i><i class="sprite duck walk" style="--x:0;--y:1;--size:128px"></i><i class="sprite hero walk" style="--x:0;--y:1;--size:128px"></i><i class="sprite dog walk" style="--x:0;--y:1;--size:128px"></i></div>
+  <div class="runners"><i class="sprite enemy wiggle" style="--x:2;--y:0"></i><i class="sprite enemy wiggle" style="--x:2;--y:1"></i><i class="sprite enemy wiggle" style="--x:0;--y:2"></i><i class="sprite enemy fly" style="--x:0;--y:0"></i><i class="gap"></i><i class="sprite duck walk" style="--x:0;--y:1;--size:128px"></i><i class="sprite bear walk" style="--x:0;--y:1;--size:128px"></i><i class="sprite hero walk" style="--x:0;--y:1;--size:128px"></i><i class="sprite dog walk" style="--x:0;--y:1;--size:128px"></i></div>
 </div>
 
 <main>
@@ -55,7 +55,7 @@
     <div class="trail" aria-hidden="true"><i class="sprite drop" style="--x:3;--y:0"></i><i class="sprite shot" style="--x:3;--y:1"></i><i class="sprite shot" style="--x:3;--y:1"></i><i class="sprite drop" style="--x:3;--y:0"></i><i class="sprite shot" style="--x:3;--y:1"></i><i class="sprite shot" style="--x:3;--y:1"></i><i class="sprite drop" style="--x:3;--y:0"></i></div>
     <h2>Who will you go with?</h2>
     <p>Give a pal a tap!</p>
-    <div class="cards">
+    <div class="cards friends">
     <button class="card" type="button">
       <span class="bubble">Leave the stars to me, meow!</span>
       <i class="sprite hero friend walk" style="--x:0;--y:0"></i>
@@ -77,6 +77,13 @@
       <em>a little knight</em>
       <span class="skill"><i class="sprite special" style="--x:3;--y:0"></i><span><b>Sword Slash</b>A wide swing to the front</span></span>
     </button>
+    <button class="card" type="button">
+      <span class="bubble">Honey first, then we go~</span>
+      <i class="sprite bear friend walk" style="--x:0;--y:0"></i>
+      <strong>Honeybear</strong>
+      <em>an easygoing honey thrower</em>
+      <span class="skill"><i class="sprite honey" style="--x:0;--y:0"></i><span><b>Honey Jar</b>Sticky honey that slows enemies down</span></span>
+    </button>
     </div>
   </div>
 </section>
@@ -84,7 +91,7 @@
 <section class="ground forest">
   <div class="wrap">
     <h2>Where to?</h2>
-    <p>Big bosses are waiting in every place.</p>
+    <p>Big bosses are waiting in every place. Clear one to open the next.</p>
     <div style="height:2.6rem"></div>
     <div class="stage">
       <div class="panel photo"><img src="../img/shot-forest.webp" width="1280" height="720" loading="lazy" alt="Twinkle shooting stars at slimes in Moonlight Forest"></div>
@@ -130,7 +137,7 @@
       <div class="panel photo"><img src="../img/shot-ruins.webp" width="1280" height="720" loading="lazy" alt="Sir Woof fighting a fiery lion boss in Ember Ruins"></div>
       <div>
         <h3>Ember Ruins</h3>
-        <p class="say"><i class="sprite dog" style="--x:0;--y:0" aria-hidden="true"></i><span>Mind the fire pits, woof! This is the toughest place of all.</span></p>
+        <p class="say"><i class="sprite dog" style="--x:0;--y:0" aria-hidden="true"></i><span>Ouch, hot! Mind the fire pits, woof!</span></p>
         <div class="crowd" aria-hidden="true"><i class="sprite ember-enemy wiggle" style="--x:0;--y:0"></i><i class="sprite ember-enemy wiggle" style="--x:2;--y:0"></i><i class="sprite ember-enemy wiggle" style="--x:0;--y:1"></i><i class="sprite ember-enemy wiggle" style="--x:2;--y:1"></i><i class="sprite ember-enemy wiggle" style="--x:0;--y:2"></i><i class="sprite ember-enemy wiggle" style="--x:2;--y:2"></i><i class="sprite ember-enemy wiggle" style="--x:0;--y:3"></i><i class="sprite ember-enemy wiggle" style="--x:2;--y:3"></i></div>
       </div>
     </div>
@@ -142,6 +149,61 @@
     </ul>
   </div>
   <div class="edge" aria-hidden="true"><i class="sprite ember-prop" style="--x:0;--y:0"></i><i class="sprite ember-prop" style="--x:1;--y:1"></i><i class="sprite ember-prop" style="--x:1;--y:2"></i><i class="sprite ember-prop" style="--x:0;--y:1"></i><i class="sprite ember-prop" style="--x:3;--y:3"></i><i class="sprite ember-prop" style="--x:0;--y:2"></i><i class="sprite ember-prop" style="--x:2;--y:1"></i><i class="sprite ember-prop" style="--x:0;--y:0"></i></div>
+</section>
+
+<section class="ground garden">
+  <div class="wrap">
+    <div class="stage flip">
+      <div class="panel photo"><img src="../img/shot-garden.webp" width="1280" height="720" loading="lazy" alt="Honeybear throwing honey jars at bees in Moonhoney Garden"></div>
+      <div>
+        <h3>Moonhoney Garden</h3>
+        <p class="say"><i class="sprite bear" style="--x:0;--y:0" aria-hidden="true"></i><span>Smells so nice~ Huh? The bees look angry! Watch the thorns, too.</span></p>
+        <div class="crowd" aria-hidden="true"><i class="sprite garden-enemy wiggle" style="--x:0;--y:0"></i><i class="sprite garden-enemy wiggle" style="--x:2;--y:0"></i><i class="sprite garden-enemy wiggle" style="--x:0;--y:1"></i><i class="sprite garden-enemy wiggle" style="--x:2;--y:1"></i><i class="sprite garden-enemy wiggle" style="--x:0;--y:2"></i><i class="sprite garden-enemy wiggle" style="--x:2;--y:2"></i><i class="sprite garden-enemy wiggle" style="--x:0;--y:3"></i><i class="sprite garden-enemy wiggle" style="--x:2;--y:3"></i></div>
+      </div>
+    </div>
+    <ul class="bosses">
+      <li><i class="sprite garden-boss" style="--x:0;--y:0"></i></li>
+      <li><i class="sprite garden-boss" style="--x:0;--y:1"></i></li>
+      <li><i class="sprite garden-boss" style="--x:0;--y:2"></i></li>
+      <li><i class="sprite garden-boss" style="--x:0;--y:3"></i></li>
+    </ul>
+  </div>
+  <div class="edge" aria-hidden="true"><i class="sprite garden-prop" style="--x:0;--y:0"></i><i class="sprite garden-prop" style="--x:1;--y:0"></i><i class="sprite garden-prop" style="--x:2;--y:1"></i><i class="sprite garden-prop" style="--x:0;--y:2"></i><i class="sprite garden-prop" style="--x:3;--y:1"></i><i class="sprite garden-prop" style="--x:1;--y:2"></i><i class="sprite garden-prop" style="--x:2;--y:3"></i><i class="sprite garden-prop" style="--x:0;--y:0"></i></div>
+</section>
+
+<section class="ground tower">
+  <div class="wrap">
+    <div class="stage">
+      <div class="panel photo"><img src="../img/shot-tower.webp" width="1280" height="720" loading="lazy" alt="Twinkle fighting a clockwork raven in Starclock Tower"></div>
+      <div>
+        <h3>Starclock Tower</h3>
+        <p class="say"><i class="sprite hero" style="--x:0;--y:0" aria-hidden="true"></i><span>Tick, tock! The clockwork monsters are awake. This is the last stop, meow!</span></p>
+        <div class="crowd" aria-hidden="true"><i class="sprite tower-enemy wiggle" style="--x:0;--y:0"></i><i class="sprite tower-enemy wiggle" style="--x:2;--y:0"></i><i class="sprite tower-enemy wiggle" style="--x:0;--y:1"></i><i class="sprite tower-enemy wiggle" style="--x:2;--y:1"></i><i class="sprite tower-enemy wiggle" style="--x:0;--y:2"></i><i class="sprite tower-enemy wiggle" style="--x:2;--y:2"></i><i class="sprite tower-enemy wiggle" style="--x:0;--y:3"></i><i class="sprite tower-enemy wiggle" style="--x:2;--y:3"></i></div>
+      </div>
+    </div>
+    <ul class="bosses">
+      <li><i class="sprite tower-boss" style="--x:0;--y:0"></i></li>
+      <li><i class="sprite tower-boss" style="--x:0;--y:1"></i></li>
+      <li><i class="sprite tower-boss" style="--x:0;--y:2"></i></li>
+      <li><i class="sprite tower-boss" style="--x:0;--y:3"></i></li>
+    </ul>
+  </div>
+  <div class="edge" aria-hidden="true"><i class="sprite tower-prop" style="--x:0;--y:0"></i><i class="sprite tower-prop" style="--x:0;--y:1"></i><i class="sprite tower-prop" style="--x:1;--y:2"></i><i class="sprite tower-prop" style="--x:1;--y:0"></i><i class="sprite tower-prop" style="--x:3;--y:1"></i><i class="sprite tower-prop" style="--x:0;--y:2"></i><i class="sprite tower-prop" style="--x:2;--y:0"></i><i class="sprite tower-prop" style="--x:0;--y:0"></i></div>
+</section>
+
+<section class="ground forest">
+  <div class="wrap">
+    <div class="trail" aria-hidden="true"><i class="sprite drop" style="--x:3;--y:0"></i><i class="sprite shot" style="--x:3;--y:1"></i><i class="sprite shot" style="--x:3;--y:1"></i><i class="sprite drop" style="--x:3;--y:0"></i><i class="sprite shot" style="--x:3;--y:1"></i><i class="sprite shot" style="--x:3;--y:1"></i><i class="sprite drop" style="--x:3;--y:0"></i></div>
+    <h2>What will happen today?</h2>
+    <p>Surprises drop by in every run.<br>A shiny card means it's your lucky day!<br>Don't like your cards? Draw again, up to twice a run.</p>
+    <div class="panel gold photo wide"><img src="../img/shot-cards.webp" width="1280" height="720" loading="lazy" alt="A shiny golden card showing up on level up"></div>
+    <ul class="recipes luck">
+    <li class="panel"><i class="sprite rain" style="--x:0;--y:0" aria-hidden="true"></i><b>Star Rain</b><small>Grab the fallen star pieces</small></li>
+    <li class="panel"><i class="sprite raccoon walk" style="--x:0;--y:1" aria-hidden="true"></i><b>Golden Raccoon</b><small>Catch it before it runs away</small></li>
+    <li class="panel"><i class="sprite merchant row" style="--x:0" aria-hidden="true"></i><b>Wandering Merchant</b><small>Pick one thing with the gold from this run</small></li>
+    <li class="panel"><i class="sprite altar row" style="--x:1" aria-hidden="true"></i><b>Risky Star Altar</b><small>Beat the dare, get a big present</small></li>
+    </ul>
+  </div>
 </section>
 
 <section class="ground forest">
@@ -180,14 +242,14 @@
 
 <div class="end">
   <div class="wrap">
-    <div class="pals" aria-hidden="true"><i class="sprite duck" style="--x:3;--y:3"></i><i class="sprite hero" style="--x:3;--y:3"></i><i class="sprite dog" style="--x:3;--y:3"></i></div>
+    <div class="pals" aria-hidden="true"><i class="sprite duck" style="--x:3;--y:3"></i><i class="sprite bear" style="--x:3;--y:3"></i><i class="sprite hero" style="--x:3;--y:3"></i><i class="sprite dog" style="--x:3;--y:3"></i></div>
     <p class="cry">We saved you a spot, meow!</p>
-    <small class="note">The game itself is in Korean for now.</small>
+    <small class="note">The game is in Korean for now.</small>
     <a class="button" href="download/">Join the party<i class="sprite shot paw" style="--x:3;--y:1"></i></a>
     <p class="tell"><a href="https://forms.gle/PtVJMeNEePFHCbAW6">Tell us how it went</a></p>
     <footer>
       <p class="sns"><a href="https://www.youtube.com/@starry_pals">YouTube</a> · <a href="https://www.instagram.com/starry.pals/">Instagram</a> · <a href="https://www.facebook.com/starrypals">Facebook</a> · <a href="https://www.tiktok.com/@starry_pals">TikTok</a> · <a href="https://x.com/starry_pals">X</a></p>
-      <p>Test build 0.3.0 · Android, Mac, Windows, Linux</p>
+      <p>Test build 0.4.0 · Android, Mac, Windows, Linux</p>
       <p><a href="../" lang="ko" hreflang="ko">한국어</a></p>
       <p>© 2026 노현웅 · Font: <a href="../fonts/OFL.txt">Jua</a></p>
       <p>Please don't re-upload or sell the game files, art or sounds.<br>Gameplay videos and screenshots are welcome.</p>
