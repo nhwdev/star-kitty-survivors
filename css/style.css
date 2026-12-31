@@ -331,8 +331,8 @@ html[lang=en] .system .button { font-size: 1.2rem; }
 .how li, .how p { text-wrap: pretty; }
 .how li::marker { color: var(--mint); }
 .how b { font-weight: 400; color: var(--mint); }
-.how code { font: 0.85rem/1.5 ui-monospace, Menlo, Consolas, monospace; color: var(--soft); word-break: break-all; }
-.how summary { cursor: pointer; font-size: 1.3rem; color: var(--gold); }
+.how summary { cursor: pointer; color: var(--gold); }
+.how summary h3 { display: inline; }
 
 /* 영상 양옆의 그림이 화면 밖으로 나가면 페이지가 그만큼 넓어집니다. */
 @media (max-width: 1230px) {

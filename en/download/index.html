@@ -17,8 +17,8 @@
 <link rel="alternate" hreflang="en" href="https://starrypals.noh.work/en/download/">
 <link rel="icon" href="../../img/icon.png">
 <link rel="preload" href="../../fonts/jua.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../../css/style.css">
-<script src="../../js/page.js" defer></script>
+<link rel="stylesheet" href="../../css/style.css?v=20270101">
+<script src="../../js/page.js?v=20270101" defer></script>
 </head>
 <body>
 <main class="ground forest start">
@@ -26,8 +26,8 @@
     <a class="button quiet home" href="../"><i class="sprite hero" style="--x:0;--y:0"></i>Starry Pals</a>
     <h1>Join the party</h1>
     <p>Pick the pal that matches your device. This is a test build, and the game itself is in Korean for now.</p>
-    <p class="renamed">Version 0.4.0 is out!<br>It can't play together with 0.3.0, so you and your friend both need the new one.</p>
-    <p class="renamed warn">Once you've opened 0.4.0, please don't go back to 0.3.0.<br>The old version can't read your new progress and will start over.</p>
+    <p class="renamed">A new version is out!<br>To play together, you and your friend both need the new one.</p>
+    <p class="renamed warn">Once you've opened the new version, please don't open the old game again.<br>Your progress would start over.</p>
     <div class="panel info phone" id="iphone" hidden>
       <p>Not on iPhone or iPad yet. Copy the address and open it on an Android phone or a computer!</p>
       <code class="address">starrypals.noh.work/en/download/</code>
@@ -58,14 +58,14 @@
       <span class="seal" style="--x:1;--y:0"><i class="sprite duck friend walk" style="--x:0;--y:0"></i></span>
       <span class="tag">This is your computer!</span>
       <strong>Windows</strong>
-      <p>Windows 10 or later, 64-bit<br>122MB</p>
+      <p>Windows 10 or later<br>122MB</p>
       <a class="button accept" href="https://github.com/nhwdev/starry-pals/releases/download/v0.4.0/starry-pals-0.4.0-windows.zip">Get for Windows<i class="sprite shot paw" style="--x:3;--y:1"></i></a>
     </div>
     <div class="card system" id="linux">
       <span class="seal" style="--x:0;--y:1"><i class="sprite dog friend walk" style="--x:0;--y:0"></i></span>
       <span class="tag">This is your computer!</span>
       <strong>Linux</strong>
-      <p>Ubuntu 22.04 or later, 64-bit,<br>Vulkan graphics<br>117MB</p>
+      <p>Ubuntu 22.04 or later<br>117MB</p>
       <a class="button accept" href="https://github.com/nhwdev/starry-pals/releases/download/v0.4.0/starry-pals-0.4.0-linux.tar.gz">Get for Linux<i class="sprite shot paw" style="--x:3;--y:1"></i></a>
     </div>
     </div>
@@ -73,10 +73,10 @@
     <div style="height:4rem"></div>
     <div class="trail" aria-hidden="true"><i class="sprite drop" style="--x:3;--y:0"></i><i class="sprite shot" style="--x:3;--y:1"></i><i class="sprite shot" style="--x:3;--y:1"></i><i class="sprite drop" style="--x:3;--y:0"></i><i class="sprite shot" style="--x:3;--y:1"></i><i class="sprite shot" style="--x:3;--y:1"></i><i class="sprite drop" style="--x:3;--y:0"></i></div>
     <h2>Your device may stop it at first</h2>
-    <p>The game isn't in a store and has no paid signature yet, so your device asks once. Follow these steps only for files you got from this page.</p>
+    <p>The game isn't in a store yet, so your device asks once. Follow these steps only for files you got from this page.</p>
     <div class="hows">
-    <section class="panel info how" id="how-android">
-      <h3>Android</h3>
+    <details class="panel info how" id="how-android">
+      <summary><h3>Android</h3></summary>
       <ol>
         <li>Tap <b>Get for Android</b> above. If your phone says the file might be harmful, check that it came from this page and choose to download it.</li>
         <li>Open the file from the notification, or find it under <b>Downloads</b> in your <b>Files</b> app.</li>
@@ -92,9 +92,9 @@
         <li>When it's done, <b>turn Auto Blocker back on</b>. The game still works with it on.</li>
       </ol>
       <p>If you opened this page inside another app and the download doesn't start, open it in Chrome instead.</p>
-    </section>
-    <section class="panel info how" id="how-mac">
-      <h3>Mac</h3>
+    </details>
+    <details class="panel info how" id="how-mac">
+      <summary><h3>Mac</h3></summary>
       <ol>
         <li>Unzip it and double-click <b>별밤 원정대</b> (that's Starry Pals in Korean).</li>
         <li>If your Mac says it can't verify the app, click <b>Done</b>.</li>
@@ -102,51 +102,43 @@
       </ol>
       <h4>If you already have the game</h4>
       <p>Your progress stays even if you delete the old version. Please delete it so you don't open it by mistake.</p>
-    </section>
-    <section class="panel info how" id="how-windows">
-      <h3>Windows</h3>
+    </details>
+    <details class="panel info how" id="how-windows">
+      <summary><h3>Windows</h3></summary>
       <ol>
         <li>Right-click the zip, choose <b>Extract All</b> and open the folder. The game can't find its pictures unless you extract it first.</li>
         <li>Double-click <b>starry-pals</b>.</li>
         <li>If <b>Windows protected your PC</b> appears, click <b>More info → Run anyway</b>.</li>
       </ol>
+      <p>You need 64-bit Windows.</p>
       <h4>If you already have the game</h4>
       <p>Your progress stays even if you delete the old version. Please delete it so you don't open it by mistake.</p>
-    </section>
-    <section class="panel info how" id="how-linux">
-      <h3>Linux</h3>
+    </details>
+    <details class="panel info how" id="how-linux">
+      <summary><h3>Linux</h3></summary>
       <ol>
         <li>Unpack it and run <b>starry-pals</b>.</li>
       </ol>
+      <p>You need a 64-bit computer with Vulkan graphics.</p>
       <h4>If you already have the game</h4>
       <p>Your progress stays even if you delete the old version. Please delete it so you don't open it by mistake.</p>
-    </section>
+    </details>
     </div>
     <section class="panel info how">
       <h3>How do I play?</h3>
       <ul>
         <li>On a phone, press anywhere and drag the way you want to go. On a computer, use the arrow keys, WASD, a mouse or a gamepad. Gamepads work only on a computer. Attacks fire on their own.</li>
         <li>On a phone you can choose landscape or portrait under <b>설정 (Settings) → 화면 방향 (Screen direction)</b>.</li>
-        <li>To play together, one of you taps <b>방 만들기 (Make a room)</b> and the other types the code under <b>방 들어가기 (Join a room)</b>. Phones and computers can mix. You need the same Wi-Fi and the same game version.</li>
+        <li>To play together, one of you taps <b>방 만들기 (Make a room)</b> and the other types the code under <b>방 들어가기 (Join a room)</b>. Phones and computers can mix. You need the same Wi-Fi, and you both need the new version.</li>
       </ul>
     </section>
     <section class="panel info how">
       <h3>Good to know</h3>
       <ul>
-        <li>We've tested mostly on a Mac. On Windows we've only seen the last version, 0.3.0, start on a real computer. We haven't tried 0.4.0 there yet, or any version on a real Linux computer.</li>
-        <li>On Android we've only tried a virtual phone. If it's slow, hot or sounds odd on a real one, please tell us!</li>
+        <li>This is still a test build, so it may not run well on every phone or computer. If something seems off, please tell us!</li>
         <li>Did it work or not? <a href="https://forms.gle/PtVJMeNEePFHCbAW6">Tell us here</a>. No sign-up, just a few taps.</li>
       </ul>
     </section>
-    <details class="panel info how">
-      <summary>Check that your file is intact <span style="white-space:nowrap">(SHA-256)</span></summary>
-      <ul>
-        <li>Android<br><code>8708f46adffb8dfc77790866c310f7ab32140b7f51f134c4d75f668387c40686</code></li>
-        <li>Mac<br><code>b5954582f54e51ecb8af7ffde4858adb963a2cf1c839355a2dbdceda18693e10</code></li>
-        <li>Windows<br><code>719835a1c8e5d4f8603974722e3d6df0e7a90e592a15af1ec5e14836f0f938bd</code></li>
-        <li>Linux<br><code>3153ed890fb53584a8b9947c91a795984ac01c79df4d5ebbd73482f4318bb03f</code></li>
-      </ul>
-    </details>
   </div>
 </main>
 <div class="end" style="padding-top:3rem">

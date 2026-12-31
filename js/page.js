@@ -50,7 +50,7 @@ if (film) {
   }, { threshold: 0.3 }).observe(film);
 }
 
-// 보고 있는 폰이나 컴퓨터에 맞는 칸을 금색으로 알려 주고, 켜는 방법도 맨 앞에 놓습니다.
+// 보고 있는 폰이나 컴퓨터에 맞는 칸을 금색으로 알려 주고, 켜는 방법도 맨 앞에 펼쳐 놓습니다.
 if (document.querySelector(".system")) {
   const mine = /Android/.test(agent) ? "android" : /Windows/.test(agent) ? "windows" : /Mac/.test(agent) ? "mac" : /Linux|X11/.test(agent) ? "linux" : "";
   // 앱 안에서 열면 파일이 안 받아질 수 있어서, 다른 브라우저로 여는 방법을 알려 줍니다.
@@ -59,7 +59,9 @@ if (document.querySelector(".system")) {
   else if (inApp) document.getElementById("in-app").hidden = false;
   if (mine && !apple) {
     document.getElementById(mine).classList.add("mine");
-    document.querySelector(".hows").prepend(document.getElementById(`how-${mine}`));
+    const how = document.getElementById(`how-${mine}`);
+    how.open = true;
+    document.querySelector(".hows").prepend(how);
   }
 }
 
