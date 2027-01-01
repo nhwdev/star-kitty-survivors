@@ -17,8 +17,8 @@
 <link rel="alternate" hreflang="en" href="https://starrypals.noh.work/en/">
 <link rel="icon" href="../img/icon.png">
 <link rel="preload" href="../fonts/jua.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../css/style.css?v=20270101">
-<script src="../js/page.js?v=20270101" defer></script>
+<link rel="stylesheet" href="../css/style.css?v=20270101b">
+<script src="../js/page.js?v=20270101b" defer></script>
 </head>
 <body>
 <header class="top">
@@ -56,7 +56,7 @@
     <div class="trail" aria-hidden="true"><i class="sprite drop" style="--x:3;--y:0"></i><i class="sprite shot" style="--x:3;--y:1"></i><i class="sprite shot" style="--x:3;--y:1"></i><i class="sprite drop" style="--x:3;--y:0"></i><i class="sprite shot" style="--x:3;--y:1"></i><i class="sprite shot" style="--x:3;--y:1"></i><i class="sprite drop" style="--x:3;--y:0"></i></div>
     <h2>Who will you go with?</h2>
     <p>Give a pal a tap!</p>
-    <div class="cards friends">
+    <div class="swipe cards friends">
     <button class="card" type="button">
       <span class="bubble">Leave the stars to me, meow!</span>
       <span class="seal" style="--x:0;--y:0"><i class="sprite hero friend walk" style="--x:0;--y:0"></i></span>
@@ -93,103 +93,79 @@
   <div class="wrap">
     <h2>Where to?</h2>
     <p>Big bosses are waiting in every place. Clear one to open the next.</p>
-    <div style="height:2.6rem"></div>
-    <div class="stage">
-      <div class="panel team photo"><img src="../img/shot-forest.webp" width="1280" height="720" loading="lazy" alt="Twinkle shooting stars at slimes in Moonlight Forest"></div>
-      <div>
-        <h3>Moonlight Forest</h3>
-        <p class="say"><i class="sprite hero" style="--x:0;--y:0" aria-hidden="true"></i><span>Slimes and tiny ghosts live here. Let's start here, meow!</span></p>
-        <div class="crowd" aria-hidden="true"><i class="sprite enemy wiggle" style="--x:0;--y:0"></i><i class="sprite enemy wiggle" style="--x:2;--y:0"></i><i class="sprite enemy wiggle" style="--x:0;--y:1"></i><i class="sprite enemy wiggle" style="--x:2;--y:1"></i><i class="sprite enemy wiggle" style="--x:0;--y:2"></i><i class="sprite enemy wiggle" style="--x:2;--y:2"></i><i class="sprite enemy wiggle" style="--x:0;--y:3"></i><i class="sprite enemy wiggle" style="--x:2;--y:3"></i></div>
-      </div>
-    </div>
-    <ul class="bosses">
-      <li><i class="sprite boss" style="--x:0;--y:0"></i></li>
-      <li><i class="sprite boss" style="--x:0;--y:1"></i></li>
-      <li><i class="sprite boss" style="--x:0;--y:2"></i></li>
-      <li><i class="sprite boss" style="--x:0;--y:3"></i></li>
+    <ul class="swipe places">
+      <li class="place forest">
+        <img src="../img/shot-forest.webp" width="1280" height="720" loading="lazy" alt="Twinkle shooting stars at slimes in Moonlight Forest">
+        <div>
+          <h3>Moonlight Forest</h3>
+          <p class="say"><i class="sprite hero" style="--x:0;--y:0" aria-hidden="true"></i><span>Slimes and tiny ghosts live here. Let's start here, meow!</span></p>
+          <div class="crowd" aria-hidden="true"><i class="sprite enemy wiggle" style="--x:0;--y:0"></i><i class="sprite enemy wiggle" style="--x:2;--y:0"></i><i class="sprite enemy wiggle" style="--x:0;--y:1"></i><i class="sprite enemy wiggle" style="--x:2;--y:1"></i><i class="sprite enemy wiggle" style="--x:0;--y:2"></i><i class="sprite enemy wiggle" style="--x:2;--y:2"></i><i class="sprite enemy wiggle" style="--x:0;--y:3"></i><i class="sprite enemy wiggle" style="--x:2;--y:3"></i></div>
+        </div>
+        <ul class="bosses">
+          <li><i class="sprite boss" style="--x:0;--y:0"></i></li>
+          <li><i class="sprite boss" style="--x:0;--y:1"></i></li>
+          <li><i class="sprite boss" style="--x:0;--y:2"></i></li>
+          <li><i class="sprite boss" style="--x:0;--y:3"></i></li>
+        </ul>
+      </li>
+      <li class="place harbor">
+        <img src="../img/shot-harbor.webp" width="1280" height="720" loading="lazy" alt="Ripple fighting in Frost Harbor">
+        <div>
+          <h3>Frost Harbor</h3>
+          <p class="say"><i class="sprite duck" style="--x:0;--y:0" aria-hidden="true"></i><span>The ice is slippery, quack! Watch out for pirate penguins!</span></p>
+          <div class="crowd" aria-hidden="true"><i class="sprite ice-enemy wiggle" style="--x:0;--y:0"></i><i class="sprite ice-enemy wiggle" style="--x:2;--y:0"></i><i class="sprite ice-enemy wiggle" style="--x:0;--y:1"></i><i class="sprite ice-enemy wiggle" style="--x:2;--y:1"></i><i class="sprite ice-enemy wiggle" style="--x:0;--y:2"></i><i class="sprite ice-enemy wiggle" style="--x:2;--y:2"></i><i class="sprite ice-enemy wiggle" style="--x:0;--y:3"></i><i class="sprite ice-enemy wiggle" style="--x:2;--y:3"></i></div>
+        </div>
+        <ul class="bosses">
+          <li><i class="sprite ice-boss" style="--x:0;--y:0"></i></li>
+          <li><i class="sprite ice-boss" style="--x:0;--y:1"></i></li>
+          <li><i class="sprite ice-boss" style="--x:0;--y:2"></i></li>
+          <li><i class="sprite ice-boss" style="--x:0;--y:3"></i></li>
+        </ul>
+      </li>
+      <li class="place ruins">
+        <img src="../img/shot-ruins.webp" width="1280" height="720" loading="lazy" alt="Sir Woof fighting a fiery lion boss in Ember Ruins">
+        <div>
+          <h3>Ember Ruins</h3>
+          <p class="say"><i class="sprite dog" style="--x:0;--y:0" aria-hidden="true"></i><span>Ouch, hot! Mind the fire pits, woof!</span></p>
+          <div class="crowd" aria-hidden="true"><i class="sprite ember-enemy wiggle" style="--x:0;--y:0"></i><i class="sprite ember-enemy wiggle" style="--x:2;--y:0"></i><i class="sprite ember-enemy wiggle" style="--x:0;--y:1"></i><i class="sprite ember-enemy wiggle" style="--x:2;--y:1"></i><i class="sprite ember-enemy wiggle" style="--x:0;--y:2"></i><i class="sprite ember-enemy wiggle" style="--x:2;--y:2"></i><i class="sprite ember-enemy wiggle" style="--x:0;--y:3"></i><i class="sprite ember-enemy wiggle" style="--x:2;--y:3"></i></div>
+        </div>
+        <ul class="bosses">
+          <li><i class="sprite ember-boss" style="--x:0;--y:0"></i></li>
+          <li><i class="sprite ember-boss" style="--x:0;--y:1"></i></li>
+          <li><i class="sprite ember-boss" style="--x:0;--y:2"></i></li>
+          <li><i class="sprite ember-boss" style="--x:0;--y:3"></i></li>
+        </ul>
+      </li>
+      <li class="place garden">
+        <img src="../img/shot-garden.webp" width="1280" height="720" loading="lazy" alt="Honeybear throwing honey jars at bees in Moonhoney Garden">
+        <div>
+          <h3>Moonhoney Garden</h3>
+          <p class="say"><i class="sprite bear" style="--x:0;--y:0" aria-hidden="true"></i><span>Smells so nice~ Huh? The bees look angry! Watch the thorns, too.</span></p>
+          <div class="crowd" aria-hidden="true"><i class="sprite garden-enemy wiggle" style="--x:0;--y:0"></i><i class="sprite garden-enemy wiggle" style="--x:2;--y:0"></i><i class="sprite garden-enemy wiggle" style="--x:0;--y:1"></i><i class="sprite garden-enemy wiggle" style="--x:2;--y:1"></i><i class="sprite garden-enemy wiggle" style="--x:0;--y:2"></i><i class="sprite garden-enemy wiggle" style="--x:2;--y:2"></i><i class="sprite garden-enemy wiggle" style="--x:0;--y:3"></i><i class="sprite garden-enemy wiggle" style="--x:2;--y:3"></i></div>
+        </div>
+        <ul class="bosses">
+          <li><i class="sprite garden-boss" style="--x:0;--y:0"></i></li>
+          <li><i class="sprite garden-boss" style="--x:0;--y:1"></i></li>
+          <li><i class="sprite garden-boss" style="--x:0;--y:2"></i></li>
+          <li><i class="sprite garden-boss" style="--x:0;--y:3"></i></li>
+        </ul>
+      </li>
+      <li class="place tower">
+        <img src="../img/shot-tower.webp" width="1280" height="720" loading="lazy" alt="Twinkle fighting a clockwork raven in Starclock Tower">
+        <div>
+          <h3>Starclock Tower</h3>
+          <p class="say"><i class="sprite hero" style="--x:0;--y:0" aria-hidden="true"></i><span>Tick, tock! The clockwork monsters are awake. This is the last stop, meow!</span></p>
+          <div class="crowd" aria-hidden="true"><i class="sprite tower-enemy wiggle" style="--x:0;--y:0"></i><i class="sprite tower-enemy wiggle" style="--x:2;--y:0"></i><i class="sprite tower-enemy wiggle" style="--x:0;--y:1"></i><i class="sprite tower-enemy wiggle" style="--x:2;--y:1"></i><i class="sprite tower-enemy wiggle" style="--x:0;--y:2"></i><i class="sprite tower-enemy wiggle" style="--x:2;--y:2"></i><i class="sprite tower-enemy wiggle" style="--x:0;--y:3"></i><i class="sprite tower-enemy wiggle" style="--x:2;--y:3"></i></div>
+        </div>
+        <ul class="bosses">
+          <li><i class="sprite tower-boss" style="--x:0;--y:0"></i></li>
+          <li><i class="sprite tower-boss" style="--x:0;--y:1"></i></li>
+          <li><i class="sprite tower-boss" style="--x:0;--y:2"></i></li>
+          <li><i class="sprite tower-boss" style="--x:0;--y:3"></i></li>
+        </ul>
+      </li>
     </ul>
   </div>
-  <div class="edge" aria-hidden="true"><i class="sprite prop" style="--x:0;--y:0"></i><i class="sprite prop" style="--x:1;--y:1"></i><i class="sprite prop" style="--x:2;--y:0"></i><i class="sprite prop" style="--x:0;--y:2"></i><i class="sprite prop" style="--x:3;--y:1"></i><i class="sprite prop" style="--x:1;--y:0"></i><i class="sprite prop" style="--x:0;--y:0"></i><i class="sprite prop" style="--x:3;--y:3"></i></div>
-</section>
-
-<section class="ground harbor">
-  <div class="wrap">
-    <div class="stage flip">
-      <div class="panel team photo"><img src="../img/shot-harbor.webp" width="1280" height="720" loading="lazy" alt="Ripple fighting in Frost Harbor"></div>
-      <div>
-        <h3>Frost Harbor</h3>
-        <p class="say"><i class="sprite duck" style="--x:0;--y:0" aria-hidden="true"></i><span>The ice is slippery, quack! Watch out for pirate penguins!</span></p>
-        <div class="crowd" aria-hidden="true"><i class="sprite ice-enemy wiggle" style="--x:0;--y:0"></i><i class="sprite ice-enemy wiggle" style="--x:2;--y:0"></i><i class="sprite ice-enemy wiggle" style="--x:0;--y:1"></i><i class="sprite ice-enemy wiggle" style="--x:2;--y:1"></i><i class="sprite ice-enemy wiggle" style="--x:0;--y:2"></i><i class="sprite ice-enemy wiggle" style="--x:2;--y:2"></i><i class="sprite ice-enemy wiggle" style="--x:0;--y:3"></i><i class="sprite ice-enemy wiggle" style="--x:2;--y:3"></i></div>
-      </div>
-    </div>
-    <ul class="bosses">
-      <li><i class="sprite ice-boss" style="--x:0;--y:0"></i></li>
-      <li><i class="sprite ice-boss" style="--x:0;--y:1"></i></li>
-      <li><i class="sprite ice-boss" style="--x:0;--y:2"></i></li>
-      <li><i class="sprite ice-boss" style="--x:0;--y:3"></i></li>
-    </ul>
-  </div>
-  <div class="edge" aria-hidden="true"><i class="sprite ice-prop" style="--x:0;--y:0"></i><i class="sprite ice-prop" style="--x:1;--y:2"></i><i class="sprite ice-prop" style="--x:0;--y:1"></i><i class="sprite ice-prop" style="--x:3;--y:3"></i><i class="sprite ice-prop" style="--x:2;--y:3"></i><i class="sprite ice-prop" style="--x:3;--y:1"></i><i class="sprite ice-prop" style="--x:1;--y:1"></i><i class="sprite ice-prop" style="--x:0;--y:0"></i></div>
-</section>
-
-<section class="ground ruins">
-  <div class="wrap">
-    <div class="stage">
-      <div class="panel team photo"><img src="../img/shot-ruins.webp" width="1280" height="720" loading="lazy" alt="Sir Woof fighting a fiery lion boss in Ember Ruins"></div>
-      <div>
-        <h3>Ember Ruins</h3>
-        <p class="say"><i class="sprite dog" style="--x:0;--y:0" aria-hidden="true"></i><span>Ouch, hot! Mind the fire pits, woof!</span></p>
-        <div class="crowd" aria-hidden="true"><i class="sprite ember-enemy wiggle" style="--x:0;--y:0"></i><i class="sprite ember-enemy wiggle" style="--x:2;--y:0"></i><i class="sprite ember-enemy wiggle" style="--x:0;--y:1"></i><i class="sprite ember-enemy wiggle" style="--x:2;--y:1"></i><i class="sprite ember-enemy wiggle" style="--x:0;--y:2"></i><i class="sprite ember-enemy wiggle" style="--x:2;--y:2"></i><i class="sprite ember-enemy wiggle" style="--x:0;--y:3"></i><i class="sprite ember-enemy wiggle" style="--x:2;--y:3"></i></div>
-      </div>
-    </div>
-    <ul class="bosses">
-      <li><i class="sprite ember-boss" style="--x:0;--y:0"></i></li>
-      <li><i class="sprite ember-boss" style="--x:0;--y:1"></i></li>
-      <li><i class="sprite ember-boss" style="--x:0;--y:2"></i></li>
-      <li><i class="sprite ember-boss" style="--x:0;--y:3"></i></li>
-    </ul>
-  </div>
-  <div class="edge" aria-hidden="true"><i class="sprite ember-prop" style="--x:0;--y:0"></i><i class="sprite ember-prop" style="--x:1;--y:1"></i><i class="sprite ember-prop" style="--x:1;--y:2"></i><i class="sprite ember-prop" style="--x:0;--y:1"></i><i class="sprite ember-prop" style="--x:3;--y:3"></i><i class="sprite ember-prop" style="--x:0;--y:2"></i><i class="sprite ember-prop" style="--x:2;--y:1"></i><i class="sprite ember-prop" style="--x:0;--y:0"></i></div>
-</section>
-
-<section class="ground garden">
-  <div class="wrap">
-    <div class="stage flip">
-      <div class="panel team photo"><img src="../img/shot-garden.webp" width="1280" height="720" loading="lazy" alt="Honeybear throwing honey jars at bees in Moonhoney Garden"></div>
-      <div>
-        <h3>Moonhoney Garden</h3>
-        <p class="say"><i class="sprite bear" style="--x:0;--y:0" aria-hidden="true"></i><span>Smells so nice~ Huh? The bees look angry! Watch the thorns, too.</span></p>
-        <div class="crowd" aria-hidden="true"><i class="sprite garden-enemy wiggle" style="--x:0;--y:0"></i><i class="sprite garden-enemy wiggle" style="--x:2;--y:0"></i><i class="sprite garden-enemy wiggle" style="--x:0;--y:1"></i><i class="sprite garden-enemy wiggle" style="--x:2;--y:1"></i><i class="sprite garden-enemy wiggle" style="--x:0;--y:2"></i><i class="sprite garden-enemy wiggle" style="--x:2;--y:2"></i><i class="sprite garden-enemy wiggle" style="--x:0;--y:3"></i><i class="sprite garden-enemy wiggle" style="--x:2;--y:3"></i></div>
-      </div>
-    </div>
-    <ul class="bosses">
-      <li><i class="sprite garden-boss" style="--x:0;--y:0"></i></li>
-      <li><i class="sprite garden-boss" style="--x:0;--y:1"></i></li>
-      <li><i class="sprite garden-boss" style="--x:0;--y:2"></i></li>
-      <li><i class="sprite garden-boss" style="--x:0;--y:3"></i></li>
-    </ul>
-  </div>
-  <div class="edge" aria-hidden="true"><i class="sprite garden-prop" style="--x:0;--y:0"></i><i class="sprite garden-prop" style="--x:1;--y:0"></i><i class="sprite garden-prop" style="--x:2;--y:1"></i><i class="sprite garden-prop" style="--x:0;--y:2"></i><i class="sprite garden-prop" style="--x:3;--y:1"></i><i class="sprite garden-prop" style="--x:1;--y:2"></i><i class="sprite garden-prop" style="--x:2;--y:3"></i><i class="sprite garden-prop" style="--x:0;--y:0"></i></div>
-</section>
-
-<section class="ground tower">
-  <div class="wrap">
-    <div class="stage">
-      <div class="panel team photo"><img src="../img/shot-tower.webp" width="1280" height="720" loading="lazy" alt="Twinkle fighting a clockwork raven in Starclock Tower"></div>
-      <div>
-        <h3>Starclock Tower</h3>
-        <p class="say"><i class="sprite hero" style="--x:0;--y:0" aria-hidden="true"></i><span>Tick, tock! The clockwork monsters are awake. This is the last stop, meow!</span></p>
-        <div class="crowd" aria-hidden="true"><i class="sprite tower-enemy wiggle" style="--x:0;--y:0"></i><i class="sprite tower-enemy wiggle" style="--x:2;--y:0"></i><i class="sprite tower-enemy wiggle" style="--x:0;--y:1"></i><i class="sprite tower-enemy wiggle" style="--x:2;--y:1"></i><i class="sprite tower-enemy wiggle" style="--x:0;--y:2"></i><i class="sprite tower-enemy wiggle" style="--x:2;--y:2"></i><i class="sprite tower-enemy wiggle" style="--x:0;--y:3"></i><i class="sprite tower-enemy wiggle" style="--x:2;--y:3"></i></div>
-      </div>
-    </div>
-    <ul class="bosses">
-      <li><i class="sprite tower-boss" style="--x:0;--y:0"></i></li>
-      <li><i class="sprite tower-boss" style="--x:0;--y:1"></i></li>
-      <li><i class="sprite tower-boss" style="--x:0;--y:2"></i></li>
-      <li><i class="sprite tower-boss" style="--x:0;--y:3"></i></li>
-    </ul>
-  </div>
-  <div class="edge" aria-hidden="true"><i class="sprite tower-prop" style="--x:0;--y:0"></i><i class="sprite tower-prop" style="--x:0;--y:1"></i><i class="sprite tower-prop" style="--x:1;--y:2"></i><i class="sprite tower-prop" style="--x:1;--y:0"></i><i class="sprite tower-prop" style="--x:3;--y:1"></i><i class="sprite tower-prop" style="--x:0;--y:2"></i><i class="sprite tower-prop" style="--x:2;--y:0"></i><i class="sprite tower-prop" style="--x:0;--y:0"></i></div>
 </section>
 
 <section class="ground forest join">
@@ -205,7 +181,7 @@
     <h2>What will happen today?</h2>
     <p>Surprises drop by in every run.<br>A shiny card means it's your lucky day!<br>Don't like your cards? Draw again, up to twice a run.</p>
     <div class="panel team photo wide"><img src="../img/shot-cards.webp" width="1280" height="720" loading="lazy" alt="A shiny golden card showing up on level up"></div>
-    <ul class="recipes luck">
+    <ul class="swipe recipes luck">
     <li class="panel growth"><i class="sprite rain" style="--x:0;--y:0" aria-hidden="true"></i><b>Star Rain</b><small>Grab the fallen star pieces</small></li>
     <li class="panel shop"><i class="sprite raccoon walk" style="--x:0;--y:1" aria-hidden="true"></i><b>Golden Raccoon</b><small>Catch it before it runs away</small></li>
     <li class="panel shop"><i class="sprite merchant row" style="--x:0" aria-hidden="true"></i><b>Wandering Merchant</b><small>Pick one thing with the gold from this run</small></li>
@@ -219,7 +195,7 @@
     <div class="trail" aria-hidden="true"><i class="sprite drop" style="--x:3;--y:0"></i><i class="sprite shot" style="--x:3;--y:1"></i><i class="sprite shot" style="--x:3;--y:1"></i><i class="sprite drop" style="--x:3;--y:0"></i><i class="sprite shot" style="--x:3;--y:1"></i><i class="sprite shot" style="--x:3;--y:1"></i><i class="sprite drop" style="--x:3;--y:0"></i></div>
     <h2>Your weapons grow up</h2>
     <p>Level up a weapon, find its secret partner, open a boss chest, and it evolves!<br>Which partner? That's a secret for you to find!</p>
-    <ul class="recipes">
+    <ul class="swipe recipes">
     <li class="panel codex"><div aria-hidden="true"><i class="sprite weapon" style="--x:0;--y:0"></i>+<em class="secret">?</em><span>→</span><i class="sprite weapon grown" style="--x:0;--y:2"></i></div></li>
     <li class="panel codex"><div aria-hidden="true"><i class="sprite weapon" style="--x:1;--y:0"></i>+<em class="secret">?</em><span>→</span><i class="sprite weapon grown" style="--x:1;--y:2"></i></div></li>
     <li class="panel codex"><div aria-hidden="true"><i class="sprite weapon" style="--x:2;--y:0"></i>+<em class="secret">?</em><span>→</span><i class="sprite weapon grown" style="--x:2;--y:2"></i></div></li>

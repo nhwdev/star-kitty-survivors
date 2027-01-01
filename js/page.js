@@ -30,6 +30,53 @@ for (const card of document.querySelectorAll("button.card")) {
   card.querySelector(".friend").addEventListener("animationend", (e) => e.target.classList.remove("hop"));
 }
 
+// 같은 종류의 칸은 좌우로 넘깁니다. 한눈에 다 보이는 넓은 화면에서는 점과 화살표를 숨깁니다.
+for (const swipe of document.querySelectorAll(".swipe")) {
+  const words = document.documentElement.lang === "en" ? ["Previous", "Next"] : ["이전", "다음"];
+  const turn = document.createElement("div");
+  turn.className = "turn";
+  const [back, next] = words.map((word, i) => {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = `button quiet ${i ? "next" : "back"}`;
+    button.setAttribute("aria-label", word);
+    return button;
+  });
+  const dots = document.createElement("div");
+  dots.className = "dots";
+  turn.append(back, dots, next);
+  swipe.after(turn);
+
+  let step, seen, stops;
+  const now = () => (swipe.scrollLeft + swipe.clientWidth >= swipe.scrollWidth - 2 ? stops - 1 : Math.round(swipe.scrollLeft / step));
+  const mark = () => {
+    const at = now();
+    [...dots.children].forEach((dot, i) => dot.classList.toggle("on", i === at));
+    back.disabled = at === 0;
+    next.disabled = at === stops - 1;
+  };
+  const measure = () => {
+    const [first, second] = swipe.children;
+    step = second.offsetLeft - first.offsetLeft;
+    seen = Math.max(1, Math.floor((swipe.clientWidth + 1) / step));
+    stops = swipe.scrollWidth - swipe.clientWidth > 2 ? swipe.children.length - seen + 1 : 1;
+    turn.hidden = stops === 1;
+    dots.replaceChildren(...Array.from({ length: stops }, () => document.createElement("i")));
+    mark();
+  };
+  const go = (way) => swipe.scrollTo({ left: (now() + way * seen) * step, behavior: still ? "auto" : "smooth" });
+  back.addEventListener("click", () => go(-1));
+  next.addEventListener("click", () => go(1));
+  swipe.addEventListener("scroll", mark, { passive: true });
+  new ResizeObserver(measure).observe(swipe);
+  // 넘겼을 때 사진이 늦게 뜨지 않게, 가까이 오면 옆 칸의 사진도 받아 둡니다.
+  new IntersectionObserver(([near], watch) => {
+    if (!near.isIntersecting) return;
+    for (const photo of swipe.querySelectorAll("img")) photo.loading = "eager";
+    watch.disconnect();
+  }, { rootMargin: "800px" }).observe(swipe);
+}
+
 // 영상은 화면에 보일 때만 재생합니다. 사용자가 멈추면 다시 켜지 않습니다.
 const film = document.querySelector("video");
 if (film) {

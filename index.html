@@ -18,8 +18,8 @@
 <link rel="alternate" hreflang="en" href="https://starrypals.noh.work/en/">
 <link rel="icon" href="img/icon.png">
 <link rel="preload" href="fonts/jua.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="css/style.css?v=20270101">
-<script src="js/page.js?v=20270101" defer></script>
+<link rel="stylesheet" href="css/style.css?v=20270101b">
+<script src="js/page.js?v=20270101b" defer></script>
 </head>
 <body>
 <header class="top">
@@ -56,7 +56,7 @@
     <div class="trail" aria-hidden="true"><i class="sprite drop" style="--x:3;--y:0"></i><i class="sprite shot" style="--x:3;--y:1"></i><i class="sprite shot" style="--x:3;--y:1"></i><i class="sprite drop" style="--x:3;--y:0"></i><i class="sprite shot" style="--x:3;--y:1"></i><i class="sprite shot" style="--x:3;--y:1"></i><i class="sprite drop" style="--x:3;--y:0"></i></div>
     <h2>누구랑 갈까요?</h2>
     <p>친구를 콕 눌러 보세요!</p>
-    <div class="cards friends">
+    <div class="swipe cards friends">
     <button class="card" type="button">
       <span class="bubble">별은 내가 쏜다냥!</span>
       <span class="seal" style="--x:0;--y:0"><i class="sprite hero friend walk" style="--x:0;--y:0"></i></span>
@@ -93,103 +93,79 @@
   <div class="wrap">
     <h2>어디로 갈까요?</h2>
     <p>곳곳에서 커다란 보스가 기다려요. 한 곳을 깨면 다음 곳이 열려요.</p>
-    <div style="height:2.6rem"></div>
-    <div class="stage">
-      <div class="panel team photo"><img src="img/shot-forest.webp" width="1280" height="720" loading="lazy" alt="별냥이가 달빛 숲에서 별을 쏘며 슬라임을 피하는 게임 화면"></div>
-      <div>
-        <h3>달빛 숲</h3>
-        <p class="say"><i class="sprite hero" style="--x:0;--y:0" aria-hidden="true"></i><span>슬라임이랑 꼬마 유령이 산다냥. 처음이면 여기부터 가자냥!</span></p>
-        <div class="crowd" aria-hidden="true"><i class="sprite enemy wiggle" style="--x:0;--y:0"></i><i class="sprite enemy wiggle" style="--x:2;--y:0"></i><i class="sprite enemy wiggle" style="--x:0;--y:1"></i><i class="sprite enemy wiggle" style="--x:2;--y:1"></i><i class="sprite enemy wiggle" style="--x:0;--y:2"></i><i class="sprite enemy wiggle" style="--x:2;--y:2"></i><i class="sprite enemy wiggle" style="--x:0;--y:3"></i><i class="sprite enemy wiggle" style="--x:2;--y:3"></i></div>
-      </div>
-    </div>
-    <ul class="bosses">
-      <li><i class="sprite boss" style="--x:0;--y:0"></i><span>유령왕</span></li>
-      <li><i class="sprite boss" style="--x:0;--y:1"></i><span>수정 골렘</span></li>
-      <li><i class="sprite boss" style="--x:0;--y:2"></i><span>뿔갑옷 기사</span></li>
-      <li><i class="sprite boss" style="--x:0;--y:3"></i><span>별뿔 용</span></li>
+    <ul class="swipe places">
+      <li class="place forest">
+        <img src="img/shot-forest.webp" width="1280" height="720" loading="lazy" alt="별냥이가 달빛 숲에서 별을 쏘며 슬라임을 피하는 게임 화면">
+        <div>
+          <h3>달빛 숲</h3>
+          <p class="say"><i class="sprite hero" style="--x:0;--y:0" aria-hidden="true"></i><span>슬라임이랑 꼬마 유령이 산다냥. 처음이면 여기부터 가자냥!</span></p>
+          <div class="crowd" aria-hidden="true"><i class="sprite enemy wiggle" style="--x:0;--y:0"></i><i class="sprite enemy wiggle" style="--x:2;--y:0"></i><i class="sprite enemy wiggle" style="--x:0;--y:1"></i><i class="sprite enemy wiggle" style="--x:2;--y:1"></i><i class="sprite enemy wiggle" style="--x:0;--y:2"></i><i class="sprite enemy wiggle" style="--x:2;--y:2"></i><i class="sprite enemy wiggle" style="--x:0;--y:3"></i><i class="sprite enemy wiggle" style="--x:2;--y:3"></i></div>
+        </div>
+        <ul class="bosses">
+          <li><i class="sprite boss" style="--x:0;--y:0"></i><span>유령왕</span></li>
+          <li><i class="sprite boss" style="--x:0;--y:1"></i><span>수정 골렘</span></li>
+          <li><i class="sprite boss" style="--x:0;--y:2"></i><span>뿔갑옷 기사</span></li>
+          <li><i class="sprite boss" style="--x:0;--y:3"></i><span>별뿔 용</span></li>
+        </ul>
+      </li>
+      <li class="place harbor">
+        <img src="img/shot-harbor.webp" width="1280" height="720" loading="lazy" alt="파도리가 서리 항구에서 소용돌이와 황금비로 싸우는 게임 화면">
+        <div>
+          <h3>서리 항구</h3>
+          <p class="say"><i class="sprite duck" style="--x:0;--y:0" aria-hidden="true"></i><span>얼음 바닥이 쭈르륵 미끄럽다꽥! 해적 펭귄을 조심해라꽥!</span></p>
+          <div class="crowd" aria-hidden="true"><i class="sprite ice-enemy wiggle" style="--x:0;--y:0"></i><i class="sprite ice-enemy wiggle" style="--x:2;--y:0"></i><i class="sprite ice-enemy wiggle" style="--x:0;--y:1"></i><i class="sprite ice-enemy wiggle" style="--x:2;--y:1"></i><i class="sprite ice-enemy wiggle" style="--x:0;--y:2"></i><i class="sprite ice-enemy wiggle" style="--x:2;--y:2"></i><i class="sprite ice-enemy wiggle" style="--x:0;--y:3"></i><i class="sprite ice-enemy wiggle" style="--x:2;--y:3"></i></div>
+        </div>
+        <ul class="bosses">
+          <li><i class="sprite ice-boss" style="--x:0;--y:0"></i><span>바다코끼리 선장</span></li>
+          <li><i class="sprite ice-boss" style="--x:0;--y:1"></i><span>설산 곰</span></li>
+          <li><i class="sprite ice-boss" style="--x:0;--y:2"></i><span>심해 문어</span></li>
+          <li><i class="sprite ice-boss" style="--x:0;--y:3"></i><span>서리날개 부엉이</span></li>
+        </ul>
+      </li>
+      <li class="place ruins">
+        <img src="img/shot-ruins.webp" width="1280" height="720" loading="lazy" alt="멍기사가 잿불 유적에서 대검을 휘두르며 홍염 사자와 싸우는 게임 화면">
+        <div>
+          <h3>잿불 유적</h3>
+          <p class="say"><i class="sprite dog" style="--x:0;--y:0" aria-hidden="true"></i><span>불구덩이를 밟으면 앗&nbsp;뜨겁소멍! 발밑을 잘 보시오멍.</span></p>
+          <div class="crowd" aria-hidden="true"><i class="sprite ember-enemy wiggle" style="--x:0;--y:0"></i><i class="sprite ember-enemy wiggle" style="--x:2;--y:0"></i><i class="sprite ember-enemy wiggle" style="--x:0;--y:1"></i><i class="sprite ember-enemy wiggle" style="--x:2;--y:1"></i><i class="sprite ember-enemy wiggle" style="--x:0;--y:2"></i><i class="sprite ember-enemy wiggle" style="--x:2;--y:2"></i><i class="sprite ember-enemy wiggle" style="--x:0;--y:3"></i><i class="sprite ember-enemy wiggle" style="--x:2;--y:3"></i></div>
+        </div>
+        <ul class="bosses">
+          <li><i class="sprite ember-boss" style="--x:0;--y:0"></i><span>화산 거북</span></li>
+          <li><i class="sprite ember-boss" style="--x:0;--y:1"></i><span>가면술사</span></li>
+          <li><i class="sprite ember-boss" style="--x:0;--y:2"></i><span>홍염 사자</span></li>
+          <li><i class="sprite ember-boss" style="--x:0;--y:3"></i><span>흑요석 거신</span></li>
+        </ul>
+      </li>
+      <li class="place garden">
+        <img src="img/shot-garden.webp" width="1280" height="720" loading="lazy" alt="꿀곰이가 달꿀 정원에서 벌 떼에게 꿀단지를 던지는 게임 화면">
+        <div>
+          <h3>달꿀 정원</h3>
+          <p class="say"><i class="sprite bear" style="--x:0;--y:0" aria-hidden="true"></i><span>꽃향기 좋다곰~ 어? 벌들이 화났다곰! 가시덤불도 조심해야 한다곰.</span></p>
+          <div class="crowd" aria-hidden="true"><i class="sprite garden-enemy wiggle" style="--x:0;--y:0"></i><i class="sprite garden-enemy wiggle" style="--x:2;--y:0"></i><i class="sprite garden-enemy wiggle" style="--x:0;--y:1"></i><i class="sprite garden-enemy wiggle" style="--x:2;--y:1"></i><i class="sprite garden-enemy wiggle" style="--x:0;--y:2"></i><i class="sprite garden-enemy wiggle" style="--x:2;--y:2"></i><i class="sprite garden-enemy wiggle" style="--x:0;--y:3"></i><i class="sprite garden-enemy wiggle" style="--x:2;--y:3"></i></div>
+        </div>
+        <ul class="bosses">
+          <li><i class="sprite garden-boss" style="--x:0;--y:0"></i><span>꿀벌 근위대장</span></li>
+          <li><i class="sprite garden-boss" style="--x:0;--y:1"></i><span>난초 마녀</span></li>
+          <li><i class="sprite garden-boss" style="--x:0;--y:2"></i><span>달토끼 장사</span></li>
+          <li><i class="sprite garden-boss" style="--x:0;--y:3"></i><span>달꿀 여왕</span></li>
+        </ul>
+      </li>
+      <li class="place tower">
+        <img src="img/shot-tower.webp" width="1280" height="720" loading="lazy" alt="별냥이가 별시계탑에서 태엽 까마귀와 싸우는 게임 화면">
+        <div>
+          <h3>별시계탑</h3>
+          <p class="say"><i class="sprite hero" style="--x:0;--y:0" aria-hidden="true"></i><span>똑딱똑딱, 태엽 괴물들이 깨어났다냥! 여기가 마지막이다냥.</span></p>
+          <div class="crowd" aria-hidden="true"><i class="sprite tower-enemy wiggle" style="--x:0;--y:0"></i><i class="sprite tower-enemy wiggle" style="--x:2;--y:0"></i><i class="sprite tower-enemy wiggle" style="--x:0;--y:1"></i><i class="sprite tower-enemy wiggle" style="--x:2;--y:1"></i><i class="sprite tower-enemy wiggle" style="--x:0;--y:2"></i><i class="sprite tower-enemy wiggle" style="--x:2;--y:2"></i><i class="sprite tower-enemy wiggle" style="--x:0;--y:3"></i><i class="sprite tower-enemy wiggle" style="--x:2;--y:3"></i></div>
+        </div>
+        <ul class="bosses">
+          <li><i class="sprite tower-boss" style="--x:0;--y:0"></i><span>황금 열쇠지기</span></li>
+          <li><i class="sprite tower-boss" style="--x:0;--y:1"></i><span>태엽 까마귀</span></li>
+          <li><i class="sprite tower-boss" style="--x:0;--y:2"></i><span>진자 기사</span></li>
+          <li><i class="sprite tower-boss" style="--x:0;--y:3"></i><span>별시계 마법사</span></li>
+        </ul>
+      </li>
     </ul>
   </div>
-  <div class="edge" aria-hidden="true"><i class="sprite prop" style="--x:0;--y:0"></i><i class="sprite prop" style="--x:1;--y:1"></i><i class="sprite prop" style="--x:2;--y:0"></i><i class="sprite prop" style="--x:0;--y:2"></i><i class="sprite prop" style="--x:3;--y:1"></i><i class="sprite prop" style="--x:1;--y:0"></i><i class="sprite prop" style="--x:0;--y:0"></i><i class="sprite prop" style="--x:3;--y:3"></i></div>
-</section>
-
-<section class="ground harbor">
-  <div class="wrap">
-    <div class="stage flip">
-      <div class="panel team photo"><img src="img/shot-harbor.webp" width="1280" height="720" loading="lazy" alt="파도리가 서리 항구에서 소용돌이와 황금비로 싸우는 게임 화면"></div>
-      <div>
-        <h3>서리 항구</h3>
-        <p class="say"><i class="sprite duck" style="--x:0;--y:0" aria-hidden="true"></i><span>얼음 바닥이 쭈르륵 미끄럽다꽥! 해적 펭귄을 조심해라꽥!</span></p>
-        <div class="crowd" aria-hidden="true"><i class="sprite ice-enemy wiggle" style="--x:0;--y:0"></i><i class="sprite ice-enemy wiggle" style="--x:2;--y:0"></i><i class="sprite ice-enemy wiggle" style="--x:0;--y:1"></i><i class="sprite ice-enemy wiggle" style="--x:2;--y:1"></i><i class="sprite ice-enemy wiggle" style="--x:0;--y:2"></i><i class="sprite ice-enemy wiggle" style="--x:2;--y:2"></i><i class="sprite ice-enemy wiggle" style="--x:0;--y:3"></i><i class="sprite ice-enemy wiggle" style="--x:2;--y:3"></i></div>
-      </div>
-    </div>
-    <ul class="bosses">
-      <li><i class="sprite ice-boss" style="--x:0;--y:0"></i><span>바다코끼리 선장</span></li>
-      <li><i class="sprite ice-boss" style="--x:0;--y:1"></i><span>설산 곰</span></li>
-      <li><i class="sprite ice-boss" style="--x:0;--y:2"></i><span>심해 문어</span></li>
-      <li><i class="sprite ice-boss" style="--x:0;--y:3"></i><span>서리날개 부엉이</span></li>
-    </ul>
-  </div>
-  <div class="edge" aria-hidden="true"><i class="sprite ice-prop" style="--x:0;--y:0"></i><i class="sprite ice-prop" style="--x:1;--y:2"></i><i class="sprite ice-prop" style="--x:0;--y:1"></i><i class="sprite ice-prop" style="--x:3;--y:3"></i><i class="sprite ice-prop" style="--x:2;--y:3"></i><i class="sprite ice-prop" style="--x:3;--y:1"></i><i class="sprite ice-prop" style="--x:1;--y:1"></i><i class="sprite ice-prop" style="--x:0;--y:0"></i></div>
-</section>
-
-<section class="ground ruins">
-  <div class="wrap">
-    <div class="stage">
-      <div class="panel team photo"><img src="img/shot-ruins.webp" width="1280" height="720" loading="lazy" alt="멍기사가 잿불 유적에서 대검을 휘두르며 홍염 사자와 싸우는 게임 화면"></div>
-      <div>
-        <h3>잿불 유적</h3>
-        <p class="say"><i class="sprite dog" style="--x:0;--y:0" aria-hidden="true"></i><span>불구덩이를 밟으면 앗&nbsp;뜨겁소멍! 발밑을 잘 보시오멍.</span></p>
-        <div class="crowd" aria-hidden="true"><i class="sprite ember-enemy wiggle" style="--x:0;--y:0"></i><i class="sprite ember-enemy wiggle" style="--x:2;--y:0"></i><i class="sprite ember-enemy wiggle" style="--x:0;--y:1"></i><i class="sprite ember-enemy wiggle" style="--x:2;--y:1"></i><i class="sprite ember-enemy wiggle" style="--x:0;--y:2"></i><i class="sprite ember-enemy wiggle" style="--x:2;--y:2"></i><i class="sprite ember-enemy wiggle" style="--x:0;--y:3"></i><i class="sprite ember-enemy wiggle" style="--x:2;--y:3"></i></div>
-      </div>
-    </div>
-    <ul class="bosses">
-      <li><i class="sprite ember-boss" style="--x:0;--y:0"></i><span>화산 거북</span></li>
-      <li><i class="sprite ember-boss" style="--x:0;--y:1"></i><span>가면술사</span></li>
-      <li><i class="sprite ember-boss" style="--x:0;--y:2"></i><span>홍염 사자</span></li>
-      <li><i class="sprite ember-boss" style="--x:0;--y:3"></i><span>흑요석 거신</span></li>
-    </ul>
-  </div>
-  <div class="edge" aria-hidden="true"><i class="sprite ember-prop" style="--x:0;--y:0"></i><i class="sprite ember-prop" style="--x:1;--y:1"></i><i class="sprite ember-prop" style="--x:1;--y:2"></i><i class="sprite ember-prop" style="--x:0;--y:1"></i><i class="sprite ember-prop" style="--x:3;--y:3"></i><i class="sprite ember-prop" style="--x:0;--y:2"></i><i class="sprite ember-prop" style="--x:2;--y:1"></i><i class="sprite ember-prop" style="--x:0;--y:0"></i></div>
-</section>
-
-<section class="ground garden">
-  <div class="wrap">
-    <div class="stage flip">
-      <div class="panel team photo"><img src="img/shot-garden.webp" width="1280" height="720" loading="lazy" alt="꿀곰이가 달꿀 정원에서 벌 떼에게 꿀단지를 던지는 게임 화면"></div>
-      <div>
-        <h3>달꿀 정원</h3>
-        <p class="say"><i class="sprite bear" style="--x:0;--y:0" aria-hidden="true"></i><span>꽃향기 좋다곰~ 어? 벌들이 화났다곰! 가시덤불도 조심해야 한다곰.</span></p>
-        <div class="crowd" aria-hidden="true"><i class="sprite garden-enemy wiggle" style="--x:0;--y:0"></i><i class="sprite garden-enemy wiggle" style="--x:2;--y:0"></i><i class="sprite garden-enemy wiggle" style="--x:0;--y:1"></i><i class="sprite garden-enemy wiggle" style="--x:2;--y:1"></i><i class="sprite garden-enemy wiggle" style="--x:0;--y:2"></i><i class="sprite garden-enemy wiggle" style="--x:2;--y:2"></i><i class="sprite garden-enemy wiggle" style="--x:0;--y:3"></i><i class="sprite garden-enemy wiggle" style="--x:2;--y:3"></i></div>
-      </div>
-    </div>
-    <ul class="bosses">
-      <li><i class="sprite garden-boss" style="--x:0;--y:0"></i><span>꿀벌 근위대장</span></li>
-      <li><i class="sprite garden-boss" style="--x:0;--y:1"></i><span>난초 마녀</span></li>
-      <li><i class="sprite garden-boss" style="--x:0;--y:2"></i><span>달토끼 장사</span></li>
-      <li><i class="sprite garden-boss" style="--x:0;--y:3"></i><span>달꿀 여왕</span></li>
-    </ul>
-  </div>
-  <div class="edge" aria-hidden="true"><i class="sprite garden-prop" style="--x:0;--y:0"></i><i class="sprite garden-prop" style="--x:1;--y:0"></i><i class="sprite garden-prop" style="--x:2;--y:1"></i><i class="sprite garden-prop" style="--x:0;--y:2"></i><i class="sprite garden-prop" style="--x:3;--y:1"></i><i class="sprite garden-prop" style="--x:1;--y:2"></i><i class="sprite garden-prop" style="--x:2;--y:3"></i><i class="sprite garden-prop" style="--x:0;--y:0"></i></div>
-</section>
-
-<section class="ground tower">
-  <div class="wrap">
-    <div class="stage">
-      <div class="panel team photo"><img src="img/shot-tower.webp" width="1280" height="720" loading="lazy" alt="별냥이가 별시계탑에서 태엽 까마귀와 싸우는 게임 화면"></div>
-      <div>
-        <h3>별시계탑</h3>
-        <p class="say"><i class="sprite hero" style="--x:0;--y:0" aria-hidden="true"></i><span>똑딱똑딱, 태엽 괴물들이 깨어났다냥! 여기가 마지막이다냥.</span></p>
-        <div class="crowd" aria-hidden="true"><i class="sprite tower-enemy wiggle" style="--x:0;--y:0"></i><i class="sprite tower-enemy wiggle" style="--x:2;--y:0"></i><i class="sprite tower-enemy wiggle" style="--x:0;--y:1"></i><i class="sprite tower-enemy wiggle" style="--x:2;--y:1"></i><i class="sprite tower-enemy wiggle" style="--x:0;--y:2"></i><i class="sprite tower-enemy wiggle" style="--x:2;--y:2"></i><i class="sprite tower-enemy wiggle" style="--x:0;--y:3"></i><i class="sprite tower-enemy wiggle" style="--x:2;--y:3"></i></div>
-      </div>
-    </div>
-    <ul class="bosses">
-      <li><i class="sprite tower-boss" style="--x:0;--y:0"></i><span>황금 열쇠지기</span></li>
-      <li><i class="sprite tower-boss" style="--x:0;--y:1"></i><span>태엽 까마귀</span></li>
-      <li><i class="sprite tower-boss" style="--x:0;--y:2"></i><span>진자 기사</span></li>
-      <li><i class="sprite tower-boss" style="--x:0;--y:3"></i><span>별시계 마법사</span></li>
-    </ul>
-  </div>
-  <div class="edge" aria-hidden="true"><i class="sprite tower-prop" style="--x:0;--y:0"></i><i class="sprite tower-prop" style="--x:0;--y:1"></i><i class="sprite tower-prop" style="--x:1;--y:2"></i><i class="sprite tower-prop" style="--x:1;--y:0"></i><i class="sprite tower-prop" style="--x:3;--y:1"></i><i class="sprite tower-prop" style="--x:0;--y:2"></i><i class="sprite tower-prop" style="--x:2;--y:0"></i><i class="sprite tower-prop" style="--x:0;--y:0"></i></div>
 </section>
 
 <section class="ground forest join">
@@ -205,7 +181,7 @@
     <h2>오늘은 무슨 일이 생길까요?</h2>
     <p>판마다 깜짝 사건이 찾아와요.<br>빛나는 카드가 나오면 운이 좋은 날!<br>카드가 마음에 안 들면 한&nbsp;판에 두&nbsp;번까지 다시 뽑아요.</p>
     <div class="panel team photo wide"><img src="img/shot-cards.webp" width="1280" height="720" loading="lazy" alt="레벨이 올라 빛나는 금빛 카드가 나온 게임 화면"></div>
-    <ul class="recipes luck">
+    <ul class="swipe recipes luck">
     <li class="panel growth"><i class="sprite rain" style="--x:0;--y:0" aria-hidden="true"></i><b>별똥별 비</b><small>떨어진 별 조각을 주워요</small></li>
     <li class="panel shop"><i class="sprite raccoon walk" style="--x:0;--y:1" aria-hidden="true"></i><b>황금 너구리</b><small>달아나기 전에 잡아요</small></li>
     <li class="panel shop"><i class="sprite merchant row" style="--x:0" aria-hidden="true"></i><b>떠돌이 상인</b><small>판에서 모은 금화로 하나 골라요</small></li>
@@ -219,7 +195,7 @@
     <div class="trail" aria-hidden="true"><i class="sprite drop" style="--x:3;--y:0"></i><i class="sprite shot" style="--x:3;--y:1"></i><i class="sprite shot" style="--x:3;--y:1"></i><i class="sprite drop" style="--x:3;--y:0"></i><i class="sprite shot" style="--x:3;--y:1"></i><i class="sprite shot" style="--x:3;--y:1"></i><i class="sprite drop" style="--x:3;--y:0"></i></div>
     <h2>무기가 쑥쑥 자라요</h2>
     <p>무기를 5레벨까지 키우고 짝꿍 장신구를 챙긴 뒤 보물상자를 열면, 짠! 진화해요.<br>짝꿍은 비밀! 직접 찾아 도감을 채워요.</p>
-    <ul class="recipes">
+    <ul class="swipe recipes">
     <li class="panel codex"><div aria-hidden="true"><i class="sprite weapon" style="--x:0;--y:0"></i>+<em class="secret">?</em><span>→</span><i class="sprite weapon grown" style="--x:0;--y:2"></i></div><b>별의 왕홀</b><small>별 지팡이 + 비밀</small></li>
     <li class="panel codex"><div aria-hidden="true"><i class="sprite weapon" style="--x:1;--y:0"></i>+<em class="secret">?</em><span>→</span><i class="sprite weapon grown" style="--x:1;--y:2"></i></div><b>불사조의 불꽃</b><small>불꽃 지팡이 + 비밀</small></li>
     <li class="panel codex"><div aria-hidden="true"><i class="sprite weapon" style="--x:2;--y:0"></i>+<em class="secret">?</em><span>→</span><i class="sprite weapon grown" style="--x:2;--y:2"></i></div><b>빙하의 검</b><small>얼음 단검 + 비밀</small></li>
