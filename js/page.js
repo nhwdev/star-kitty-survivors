@@ -6,6 +6,9 @@ const apple = /iPhone|iPad|iPod/.test(agent) || (/Mac/.test(agent) && navigator.
 const sorry = document.querySelector(".apple");
 if (sorry && apple) sorry.hidden = false;
 
+// 맨 아래의 연도는 해가 바뀌면 저절로 바뀝니다.
+for (const year of document.querySelectorAll(".year")) year.textContent = new Date().getFullYear();
+
 // 누르면 폴짝 뛰고 별이 터집니다.
 function burst(x, y) {
   if (still) return;
