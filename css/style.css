@@ -1,7 +1,7 @@
 /* 글자가 줄의 한가운데에 오도록 주아체의 위아래 여백을 맞춥니다. */
 @font-face {
   font-family: Jua;
-  src: url(../fonts/jua.woff2) format("woff2");
+  src: url(../fonts/jua.woff2?v=20270101f) format("woff2");
   font-display: swap;
   ascent-override: 87.8%;
   descent-override: 12.2%;
@@ -84,6 +84,9 @@ h2 + p, .after {
 /* 한 줄이나 세 줄짜리 그림판 */
 .merchant { --sheet: url(../img/merchant.webp); }
 .altar { --sheet: url(../img/altar.webp); }
+.footprint { --sheet: url(../img/footprint.webp); }
+.heart { --sheet: url(../img/heart.webp); }
+.one { background-size: 100%; }
 .row { background-size: 400% 100%; background-position-y: 0; }
 .rain { --sheet: url(../img/star-rain.webp); background-size: 400% 300%; background-position-y: 0; }
 
@@ -104,6 +107,7 @@ h2 + p, .after {
 .team, .card { --frame: url(../img/ui/team.png); --frame-on: url(../img/ui/team-on.png); }
 .shop { --frame: url(../img/ui/shop.png); --frame-on: url(../img/ui/shop-on.png); }
 .growth { --frame: url(../img/ui/growth.png); --frame-on: url(../img/ui/growth-on.png); }
+.gold { --frame: url(../img/ui/gold.png); --frame-on: url(../img/ui/gold.png); }
 .battle { --frame: url(../img/ui/battle.png); --frame-on: url(../img/ui/battle-on.png); }
 .codex { --frame: url(../img/ui/codex.png); --frame-on: url(../img/ui/codex-on.png); }
 .info { --frame: url(../img/ui/info.png); --frame-on: url(../img/ui/info-on.png); }
@@ -314,13 +318,32 @@ main { isolation: isolate; }
 /* ── 깜짝 사건 ── */
 .wide { max-width: 860px; margin: 2.2rem auto 0; }
 .after { margin-top: 1.6rem; }
+/* 레벨이 오르면 나오는 카드 세 장. 가운데 금빛 카드가 앞에 나옵니다. */
+.draw { display: grid; grid-template-columns: repeat(3, minmax(0, 220px)); justify-content: center; align-items: center; gap: 1rem; margin: 2.2rem 0 2.6rem; padding: 0; list-style: none; text-align: center; }
+.draw li { display: flex; flex-direction: column; align-items: center; min-height: 250px; }
+.draw li:first-child { rotate: -4deg; }
+.draw li:last-child { rotate: 4deg; }
+.draw .gold { z-index: 1; scale: 1.1; filter: drop-shadow(0 0 16px #ffd15988); }
+.draw .sprite { --size: 84px; }
+.draw b { margin: auto 0; font-weight: 400; font-size: 1.35rem; line-height: 1.25; color: #fff; text-wrap: balance; }
+.draw em { font-style: normal; color: var(--mint); }
+.draw .gold em { color: var(--gold); }
+.draw small { margin-top: 0.3rem; font-size: 1rem; line-height: 1.4; color: var(--soft); text-wrap: balance; }
+
+/* ── 함께 하기 ── */
+.rescue { width: fit-content; margin: 1.6rem auto 0; }
+/* 말은 쓰러진 친구가 합니다. */
+.rescue .say span::after { left: auto; top: auto; right: 24%; bottom: -9px; translate: none; transform: none; rotate: 45deg; }
+.rescue > div { display: flex; justify-content: center; align-items: flex-end; margin-top: 1.2rem; }
+.rescue .sprite { --size: 176px; }
+.rescue .heart { --size: 64px; margin: 0 -8px 84px; animation: beat 1s ease-in-out infinite; }
+@keyframes beat { 50% { scale: 1.18; } }
 .luck .sprite { --size: 128px; margin: auto; }
 
 /* ── 마지막 ── */
 .end { position: relative; z-index: 0; text-align: center; padding: 3rem 0 2rem; }
 .end::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(#080a3347, #080a33 85%), url(../img/moon-meadow.webp) 50% 0 / 627px; image-rendering: pixelated; mask: linear-gradient(#0000, #000 150px); }
-.end .pals { justify-content: center; margin: 0 0 0.4rem; animation: breathe 2.4s ease-in-out infinite; transform-origin: 50% 90%; }
-.end .pals .sprite { width: min(23vw, 160px); }
+.win { width: min(78vw, 430px); margin: 0 auto 0.6rem; animation: breathe 2.4s ease-in-out infinite; transform-origin: 50% 90%; }
 @keyframes breathe { 50% { transform: scale(1.03, 0.96); } }
 .end .cry { font-size: clamp(2rem, 5vw, 3.25rem); color: var(--gold); margin-bottom: 1.6rem; }
 footer { margin-top: 3.5rem; color: var(--soft); font-size: 1rem; line-height: 1.8; text-wrap: balance; }
@@ -396,8 +419,14 @@ html[lang=en] .system .button { font-size: 1.2rem; }
   .title:has(.apple:not([hidden])) .button { bottom: 3.8rem; }
   .ground { padding: 2.4rem 0; }
   .end { padding-top: 1.6rem; }
-  /* 사진 속 카드의 글이 읽히게 가운데를 크게 보여 줍니다. */
-  .close img { aspect-ratio: 1.12; object-fit: cover; }
+  .draw { gap: 0.4rem; }
+  .draw li { min-height: 176px; border-width: 14px; }
+  .draw .sprite { --size: 64px; }
+  .draw b { font-size: 1.1rem; }
+  .draw em { font-size: 0.95rem; }
+  .draw small { display: none; }
+  .rescue .sprite { --size: 132px; }
+  .rescue .heart { --size: 52px; margin-bottom: 62px; }
   .wrap { width: calc(100% - 1.5rem); }
   .panel { --corner: 22px; border-width: 20px; }
   .photo { border: 0; padding: 10px; }

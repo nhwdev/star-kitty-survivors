@@ -17,9 +17,9 @@
 <link rel="alternate" hreflang="ko" href="https://starrypals.noh.work/">
 <link rel="alternate" hreflang="en" href="https://starrypals.noh.work/en/">
 <link rel="icon" href="img/icon.png">
-<link rel="preload" href="fonts/jua.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="css/style.css?v=20270101e">
-<script src="js/page.js?v=20270101e" defer></script>
+<link rel="preload" href="fonts/jua.woff2?v=20270101f" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css?v=20270101f">
+<script src="js/page.js?v=20270101f" defer></script>
 </head>
 <body>
 <header class="top">
@@ -96,7 +96,7 @@
     <p>곳곳에서 커다란 보스가 기다려요. 한 곳을 깨면 다음 곳이 열려요.</p>
     <ul class="swipe places">
       <li class="place forest">
-        <img src="img/shot-forest.webp" width="1280" height="720" loading="lazy" alt="별냥이가 달빛 숲에서 별을 쏘며 슬라임을 피하는 게임 화면">
+        <img src="img/stage-forest.webp" width="320" height="160" loading="lazy" alt="초승달 아래 등불과 보랏빛 버섯이 있는 달빛 숲">
         <div>
           <h3>달빛 숲</h3>
           <p class="say"><i class="sprite hero" style="--x:0;--y:0" aria-hidden="true"></i><span>슬라임이랑 꼬마 유령이 산다냥. 처음이면 여기부터 가자냥!</span></p>
@@ -110,7 +110,7 @@
         </ul>
       </li>
       <li class="place harbor">
-        <img src="img/shot-harbor.webp" width="1280" height="720" loading="lazy" alt="파도리가 서리 항구에서 소용돌이와 황금비로 싸우는 게임 화면">
+        <img src="img/stage-harbor.webp" width="320" height="160" loading="lazy" alt="오로라가 뜬 서리 항구의 등대와 배">
         <div>
           <h3>서리 항구</h3>
           <p class="say"><i class="sprite duck" style="--x:0;--y:0" aria-hidden="true"></i><span>얼음 바닥이 쭈르륵 미끄럽다꽥! 해적 펭귄을 조심해라꽥!</span></p>
@@ -124,7 +124,7 @@
         </ul>
       </li>
       <li class="place ruins">
-        <img src="img/shot-ruins.webp" width="1280" height="720" loading="lazy" alt="멍기사가 잿불 유적에서 대검을 휘두르며 홍염 사자와 싸우는 게임 화면">
+        <img src="img/stage-ruins.webp" width="320" height="160" loading="lazy" alt="화산 앞에 불의 문이 열린 잿불 유적">
         <div>
           <h3>잿불 유적</h3>
           <p class="say"><i class="sprite dog" style="--x:0;--y:0" aria-hidden="true"></i><span>불구덩이를 밟으면 앗&nbsp;뜨겁소멍! 발밑을 잘 보시오멍.</span></p>
@@ -138,7 +138,7 @@
         </ul>
       </li>
       <li class="place garden">
-        <img src="img/shot-garden.webp" width="1280" height="720" loading="lazy" alt="꿀곰이가 달꿀 정원에서 벌 떼에게 꿀단지를 던지는 게임 화면">
+        <img src="img/stage-garden.webp" width="320" height="160" loading="lazy" alt="커다란 벌집과 꽃이 가득한 달꿀 정원">
         <div>
           <h3>달꿀 정원</h3>
           <p class="say"><i class="sprite bear" style="--x:0;--y:0" aria-hidden="true"></i><span>꽃향기 좋다곰~ 어? 벌들이 화났다곰! 가시덤불도 조심해야 한다곰.</span></p>
@@ -152,7 +152,7 @@
         </ul>
       </li>
       <li class="place tower">
-        <img src="img/shot-tower.webp" width="1280" height="720" loading="lazy" alt="별냥이가 별시계탑에서 태엽 까마귀와 싸우는 게임 화면">
+        <img src="img/stage-tower.webp" width="320" height="160" loading="lazy" alt="구름 위에 솟은 커다란 별시계탑">
         <div>
           <h3>별시계탑</h3>
           <p class="say"><i class="sprite hero" style="--x:0;--y:0" aria-hidden="true"></i><span>똑딱똑딱, 태엽 괴물들이 깨어났다냥! 여기가 마지막이다냥.</span></p>
@@ -174,7 +174,11 @@
     <div class="trail" aria-hidden="true"><i class="sprite drop" style="--x:3;--y:0"></i><i class="sprite shot" style="--x:3;--y:1"></i><i class="sprite shot" style="--x:3;--y:1"></i><i class="sprite drop" style="--x:3;--y:0"></i><i class="sprite shot" style="--x:3;--y:1"></i><i class="sprite shot" style="--x:3;--y:1"></i><i class="sprite drop" style="--x:3;--y:0"></i></div>
     <h2>오늘은 무슨 일이 생길까요?</h2>
     <p>판마다 깜짝 사건이 찾아와요.<br>빛나는 카드가 나오면 운이 좋은 날!<br>카드가 마음에 안 들면 한&nbsp;판에 두&nbsp;번까지 다시 뽑아요.</p>
-    <div class="panel team photo wide close"><img src="img/shot-cards.webp" width="1280" height="720" loading="lazy" alt="레벨이 올라 빛나는 금빛 카드가 나온 게임 화면"></div>
+    <ul class="draw">
+      <li class="panel battle"><i class="sprite weapon" style="--x:2;--y:1" aria-hidden="true"></i><b>폭탄</b><em>새 장비</em><small>잠시 뒤 터지는 폭탄을 놓습니다</small></li>
+      <li class="panel gold"><i class="sprite one footprint" aria-hidden="true"></i><b>별가루 발자국</b><em>금빛 카드</em><small>레벨 2로 얻습니다</small></li>
+      <li class="panel battle"><i class="sprite weapon" style="--x:0;--y:1" aria-hidden="true"></i><b>새잎 활</b><em>새 장비</em><small>걸어가는 방향으로 화살을 쏩니다</small></li>
+    </ul>
     <ul class="swipe recipes luck">
     <li class="panel growth"><i class="sprite rain" style="--x:0;--y:0" aria-hidden="true"></i><b>별똥별 비</b><small>떨어진 별 조각을 주워요</small></li>
     <li class="panel shop"><i class="sprite raccoon walk" style="--x:0;--y:1" aria-hidden="true"></i><b>황금 너구리</b><small>달아나기 전에 잡아요</small></li>
@@ -206,8 +210,10 @@
   <div class="wrap">
     <div class="trail" aria-hidden="true"><i class="sprite drop" style="--x:3;--y:0"></i><i class="sprite shot" style="--x:3;--y:1"></i><i class="sprite shot" style="--x:3;--y:1"></i><i class="sprite drop" style="--x:3;--y:0"></i><i class="sprite shot" style="--x:3;--y:1"></i><i class="sprite shot" style="--x:3;--y:1"></i><i class="sprite drop" style="--x:3;--y:0"></i></div>
     <h2>둘이면 더 신나요</h2>
-    <p class="say"><i class="sprite dog" style="--x:0;--y:0" aria-hidden="true"></i><span>쓰러진 친구 곁을 4초만 지켜 주시오멍! 벌떡 일어날 것이오멍!</span></p>
-    <div class="panel team photo wide"><img src="img/shot-together.webp" width="1280" height="720" loading="lazy" alt="별냥이가 쓰러진 멍기사 곁을 지키며 살리는 게임 화면"></div>
+    <div class="rescue">
+      <p class="say"><span>쓰러진 친구 곁을 4초만 지켜 주시오멍! 벌떡 일어날 것이오멍!</span></p>
+      <div aria-hidden="true"><i class="sprite hero" style="--x:1;--y:1"></i><i class="sprite one heart"></i><i class="sprite dog" style="--x:2;--y:3"></i></div>
+    </div>
     <p class="after">여덟 글자 방 코드만 알려 주면 친구가 뿅 들어와요.<br>아직은 같은 와이파이에 있는 친구와만 할&nbsp;수&nbsp;있어요.</p>
   </div>
 </section>
@@ -215,7 +221,7 @@
 
 <div class="end">
   <div class="wrap">
-    <div class="pals" aria-hidden="true"><i class="sprite duck" style="--x:3;--y:3"></i><i class="sprite bear" style="--x:3;--y:3"></i><i class="sprite hero" style="--x:3;--y:3"></i><i class="sprite dog" style="--x:3;--y:3"></i></div>
+    <img class="win" src="img/win.webp" width="768" height="512" loading="lazy" alt="트로피를 들고 기뻐하는 별냥이, 파도리, 멍기사, 꿀곰이">
     <p class="cry">대원님 자리 비워 뒀다냥!</p>
     <a class="button" href="download/">원정대 합류하기<i class="sprite shot paw" style="--x:3;--y:1"></i></a>
     <p class="tell"><a href="https://forms.gle/PtVJMeNEePFHCbAW6">해 본 이야기 들려주기</a></p>

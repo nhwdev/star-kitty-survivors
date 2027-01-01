@@ -16,9 +16,9 @@
 <link rel="alternate" hreflang="ko" href="https://starrypals.noh.work/">
 <link rel="alternate" hreflang="en" href="https://starrypals.noh.work/en/">
 <link rel="icon" href="../img/icon.png">
-<link rel="preload" href="../fonts/jua.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../css/style.css?v=20270101e">
-<script src="../js/page.js?v=20270101e" defer></script>
+<link rel="preload" href="../fonts/jua.woff2?v=20270101f" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../css/style.css?v=20270101f">
+<script src="../js/page.js?v=20270101f" defer></script>
 </head>
 <body>
 <header class="top">
@@ -96,7 +96,7 @@
     <p>Big bosses are waiting in every place. Clear one to open the next.</p>
     <ul class="swipe places">
       <li class="place forest">
-        <img src="../img/shot-forest.webp" width="1280" height="720" loading="lazy" alt="Twinkle shooting stars at slimes in Moonlight Forest">
+        <img src="../img/stage-forest.webp" width="320" height="160" loading="lazy" alt="Moonlight Forest with a lantern and purple mushrooms under a crescent moon">
         <div>
           <h3>Moonlight Forest</h3>
           <p class="say"><i class="sprite hero" style="--x:0;--y:0" aria-hidden="true"></i><span>Slimes and tiny ghosts live here. Let's start here, meow!</span></p>
@@ -110,7 +110,7 @@
         </ul>
       </li>
       <li class="place harbor">
-        <img src="../img/shot-harbor.webp" width="1280" height="720" loading="lazy" alt="Ripple fighting in Frost Harbor">
+        <img src="../img/stage-harbor.webp" width="320" height="160" loading="lazy" alt="The lighthouse and a boat in Frost Harbor under an aurora">
         <div>
           <h3>Frost Harbor</h3>
           <p class="say"><i class="sprite duck" style="--x:0;--y:0" aria-hidden="true"></i><span>The ice is slippery, quack! Watch out for pirate penguins!</span></p>
@@ -124,7 +124,7 @@
         </ul>
       </li>
       <li class="place ruins">
-        <img src="../img/shot-ruins.webp" width="1280" height="720" loading="lazy" alt="Sir Woof fighting a fiery lion boss in Ember Ruins">
+        <img src="../img/stage-ruins.webp" width="320" height="160" loading="lazy" alt="A gate of fire in front of a volcano in Ember Ruins">
         <div>
           <h3>Ember Ruins</h3>
           <p class="say"><i class="sprite dog" style="--x:0;--y:0" aria-hidden="true"></i><span>Ouch, hot! Mind the fire pits, woof!</span></p>
@@ -138,7 +138,7 @@
         </ul>
       </li>
       <li class="place garden">
-        <img src="../img/shot-garden.webp" width="1280" height="720" loading="lazy" alt="Honeybear throwing honey jars at bees in Moonhoney Garden">
+        <img src="../img/stage-garden.webp" width="320" height="160" loading="lazy" alt="A big beehive and blooming flowers in Moonhoney Garden">
         <div>
           <h3>Moonhoney Garden</h3>
           <p class="say"><i class="sprite bear" style="--x:0;--y:0" aria-hidden="true"></i><span>Smells so nice~ Huh? The bees look angry! Watch the thorns, too.</span></p>
@@ -152,7 +152,7 @@
         </ul>
       </li>
       <li class="place tower">
-        <img src="../img/shot-tower.webp" width="1280" height="720" loading="lazy" alt="Twinkle fighting a clockwork raven in Starclock Tower">
+        <img src="../img/stage-tower.webp" width="320" height="160" loading="lazy" alt="The great Starclock Tower rising above the clouds">
         <div>
           <h3>Starclock Tower</h3>
           <p class="say"><i class="sprite hero" style="--x:0;--y:0" aria-hidden="true"></i><span>Tick, tock! The clockwork monsters are awake. This is the last stop, meow!</span></p>
@@ -174,7 +174,11 @@
     <div class="trail" aria-hidden="true"><i class="sprite drop" style="--x:3;--y:0"></i><i class="sprite shot" style="--x:3;--y:1"></i><i class="sprite shot" style="--x:3;--y:1"></i><i class="sprite drop" style="--x:3;--y:0"></i><i class="sprite shot" style="--x:3;--y:1"></i><i class="sprite shot" style="--x:3;--y:1"></i><i class="sprite drop" style="--x:3;--y:0"></i></div>
     <h2>What will happen today?</h2>
     <p>Surprises drop by in every run.<br>A shiny card means it's your lucky day!<br>Don't like your cards? Draw again, up to twice a run.</p>
-    <div class="panel team photo wide close"><img src="../img/shot-cards.webp" width="1280" height="720" loading="lazy" alt="A shiny golden card showing up on level up"></div>
+    <ul class="draw">
+      <li class="panel battle"><i class="sprite weapon" style="--x:2;--y:1" aria-hidden="true"></i><b>Bomb</b><em>New</em><small>Drops a bomb that blows up soon</small></li>
+      <li class="panel gold"><i class="sprite one footprint" aria-hidden="true"></i><b>Stardust Steps</b><em>Golden card</em><small>Starts at level 2</small></li>
+      <li class="panel battle"><i class="sprite weapon" style="--x:0;--y:1" aria-hidden="true"></i><b>Leaf Bow</b><em>New</em><small>Shoots arrows the way you walk</small></li>
+    </ul>
     <ul class="swipe recipes luck">
     <li class="panel growth"><i class="sprite rain" style="--x:0;--y:0" aria-hidden="true"></i><b>Star Rain</b><small>Grab the fallen star pieces</small></li>
     <li class="panel shop"><i class="sprite raccoon walk" style="--x:0;--y:1" aria-hidden="true"></i><b>Golden Raccoon</b><small>Catch it before it runs away</small></li>
@@ -206,8 +210,10 @@
   <div class="wrap">
     <div class="trail" aria-hidden="true"><i class="sprite drop" style="--x:3;--y:0"></i><i class="sprite shot" style="--x:3;--y:1"></i><i class="sprite shot" style="--x:3;--y:1"></i><i class="sprite drop" style="--x:3;--y:0"></i><i class="sprite shot" style="--x:3;--y:1"></i><i class="sprite shot" style="--x:3;--y:1"></i><i class="sprite drop" style="--x:3;--y:0"></i></div>
     <h2>Better with two</h2>
-    <p class="say"><i class="sprite dog" style="--x:0;--y:0" aria-hidden="true"></i><span>Stand by a fallen friend for 4 seconds, woof! Up they get!</span></p>
-    <div class="panel team photo wide"><img src="../img/shot-together.webp" width="1280" height="720" loading="lazy" alt="Twinkle reviving Sir Woof"></div>
+    <div class="rescue">
+      <p class="say"><span>Stand by a fallen friend for 4 seconds, woof! Up they get!</span></p>
+      <div aria-hidden="true"><i class="sprite hero" style="--x:1;--y:1"></i><i class="sprite one heart"></i><i class="sprite dog" style="--x:2;--y:3"></i></div>
+    </div>
     <p class="after">Share an eight-character room code and your friend pops right in.<br>For now, you both need to be on the same Wi-Fi.</p>
   </div>
 </section>
@@ -215,7 +221,7 @@
 
 <div class="end">
   <div class="wrap">
-    <div class="pals" aria-hidden="true"><i class="sprite duck" style="--x:3;--y:3"></i><i class="sprite bear" style="--x:3;--y:3"></i><i class="sprite hero" style="--x:3;--y:3"></i><i class="sprite dog" style="--x:3;--y:3"></i></div>
+    <img class="win" src="../img/win.webp" width="768" height="512" loading="lazy" alt="The four friends cheering with a trophy">
     <p class="cry">We saved you a spot, meow!</p>
     <small class="note">The game is in Korean for now.</small>
     <a class="button" href="download/">Join the party<i class="sprite shot paw" style="--x:3;--y:1"></i></a>
